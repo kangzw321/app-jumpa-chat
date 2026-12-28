@@ -1,0 +1,320 @@
+{
+  "title": "App Jumpa Chat: Official Link and Sign-In Guide",
+  "description": "App Jumpa Chat is an independent guide to the official Jumpa address (app.jumpa.chat), Google sign-in, 18+ entry rules and no-download browser access.",
+  "h1": "App Jumpa Chat: official link and sign-in guide",
+  "heroText": "Jumpa’s official browser address is https://app.jumpa.chat/. App Jumpa Chat is an independent guide that helps you verify that destination before you leave this page. People searching for app jumpa chat can open the published entry directly, use a Google account to sign in, and confirm they are 18 or older. Access runs in a web browser with no download, and the official pages describe basic use as free.",
+  "ctas": [
+    {
+      "label": "Open official Jumpa",
+      "href": "https://app.jumpa.chat/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "entry",
+      "title": "Check the address",
+      "body": "The destination uses a secure HTTPS connection and an app subdomain on Jumpa’s domain. Reading those parts separately helps you recognise a typed address, a shortened link preview or a forwarded message without relying on a logo alone.",
+      "steps": [
+        {
+          "title": "Preview before you follow",
+          "body": "On a computer, hover over a link to read the browser’s status-bar destination. On a phone, press and hold briefly to preview the address instead of opening an unknown page immediately."
+        },
+        {
+          "title": "Distinguish reading from entering",
+          "body": "Pages on the main jumpa.chat domain explain the service and its rules. Following the published entry address takes you to the separate application host where Jumpa handles sign-in."
+        },
+        {
+          "title": "Expect an ordinary link",
+          "body": "Our outbound button is standard HTML link behaviour, the same mechanism explained in MDN’s anchor-element reference. There is no cloaked redirect chain or middle page that collects details first."
+        }
+      ],
+      "table": {
+        "caption": "Parts of the published web address",
+        "columns": [
+          "Part",
+          "Value",
+          "What it tells you"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Protocol",
+              "https",
+              "The browser uses an encrypted connection to request the page."
+            ],
+            "status": "working",
+            "recordKey": "url-protocol",
+            "evidenceRefs": [
+              "ev_015",
+              "ev_016"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://jumpa.chat/"
+          },
+          {
+            "cells": [
+              "Subdomain",
+              "app",
+              "This label separates the application entry from the information pages."
+            ],
+            "status": "working",
+            "recordKey": "url-subdomain",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://jumpa.chat/"
+          },
+          {
+            "cells": [
+              "Domain",
+              "jumpa.chat",
+              "The .chat suffix is part of the domain name, not a file extension."
+            ],
+            "status": "working",
+            "recordKey": "url-domain",
+            "evidenceRefs": [
+              "ev_015",
+              "ev_016"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://jumpa.chat/ngobrol-tanpa-install/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-28"
+      }
+    },
+    {
+      "id": "sign-in",
+      "title": "Sign-in and profile details",
+      "body": "After leaving this guide, Jumpa’s own page handles Google sign-in. Its official instructions describe a short setup rather than a long profile form, and explain which details other strangers see before friendship is mutual.",
+      "items": [
+        {
+          "title": "No separate password to memorise",
+          "body": "Jumpa says signing in with Google avoids creating another service-specific password. Your authentication takes place with the provider on the official flow, never inside this guide."
+        },
+        {
+          "title": "Three details during setup",
+          "body": "The official walkthrough asks for a display name, date of birth and gender after account sign-in. Birth-date entry supports the service’s adult-only rule."
+        },
+        {
+          "title": "What a random partner sees",
+          "body": "In a random conversation, the other person sees your stated gender and age according to Jumpa’s homepage. Your name, username and photo stay hidden at that stage."
+        },
+        {
+          "title": "When a profile opens",
+          "body": "Profile details become visible only after two people agree to become friends, when both accept the friend request rather than one person choosing alone."
+        },
+        {
+          "title": "Why Google sign-in exists",
+          "body": "Jumpa’s explanation is practical: provider-based login makes accounts harder to abuse through repeated fake registrations while sparing visitors another password."
+        }
+      ]
+    },
+    {
+      "id": "browser-access",
+      "title": "Browser access without a store install",
+      "body": "Jumpa’s official guide describes it as a web app for Android, iPhone and computers. Its current distribution is the website itself; a home-screen shortcut offers convenient reopening without changing where the service runs.",
+      "items": [
+        {
+          "title": "No Play Store or App Store listing",
+          "body": "The official browser guide states that a native app is not currently available in either store and calls the web version the official one."
+        },
+        {
+          "title": "Watch for imitation downloads",
+          "body": "Because the service runs on the web, an unfamiliar store listing using the name deserves caution. Confirm the developer and address against Jumpa’s own pages before installing anything."
+        },
+        {
+          "title": "Optional notifications",
+          "body": "The browser guide describes optional alerts for matches, chat messages and friend messages. Notifications can be turned off later and are not needed to read this entry guide."
+        },
+        {
+          "title": "iPhone notification condition",
+          "body": "On iPhone, the official instructions say web notifications can be enabled only after the site has been added to the home screen."
+        },
+        {
+          "title": "Light ongoing text use",
+          "body": "Jumpa notes that opening the site loads its interface first, while later text conversations use relatively little mobile data because they exchange text."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Android with Chrome",
+          "body": "Open the site in Chrome, open the three-dot menu, then choose the add-to-home-screen option (or the install option where Chrome presents it)."
+        },
+        {
+          "title": "iPhone with Safari",
+          "body": "Open the site in Safari, tap Share, then choose Add to Home Screen so the bookmark appears as its own icon."
+        },
+        {
+          "title": "Computer with Chrome or Edge",
+          "body": "If the browser offers an install icon in the address bar, selecting it creates a shortcut-style opening experience. You can equally keep using an ordinary browser tab."
+        }
+      ]
+    },
+    {
+      "id": "what-jumpa-does",
+      "title": "What happens on Jumpa",
+      "body": "Knowing what the destination does helps you decide whether it fits your purpose before you leave. Jumpa’s homepage describes random text matching with an option to continue talking to people you choose to add.",
+      "items": [
+        {
+          "title": "Random pairing with available users",
+          "body": "Pressing the search control on the official service pairs you with someone else currently looking, rather than browsing a directory of profiles."
+        },
+        {
+          "title": "Text-first opening conversations",
+          "body": "Initial random chats are text conversations. If a conversation does not click, either person can end it and start a new search."
+        },
+        {
+          "title": "Friends continue beyond chance",
+          "body": "When two people get along, adding each other moves the conversation into a friends list so future chats do not depend on being matched again."
+        },
+        {
+          "title": "Conversation history is kept with friends",
+          "body": "The official description says friends keep the earlier conversation history, giving both sides context instead of starting from a blank screen."
+        },
+        {
+          "title": "In-chat reporting and blocking",
+          "body": "Each conversation includes controls to report or block another person, and you can end an uncomfortable exchange at any time."
+        },
+        {
+          "title": "Moderation and violation points",
+          "body": "Jumpa lists a banned-word filter and a violation-points system. Repeated rule-breaking can lead to account restrictions, while reports are reviewed by a moderation team."
+        },
+        {
+          "title": "Random-chat message retention",
+          "body": "Messages from random chats are deleted automatically after seven days, except conversations under review because someone submitted a report."
+        }
+      ]
+    },
+    {
+      "id": "checking",
+      "title": "What this check can confirm",
+      "body": "We verified the destination by reading Jumpa’s own pages on 28 December 2026. Checking a link’s publisher is different from guaranteeing a live session, and recognising an independent reference is different from trusting an official-looking badge.",
+      "items": [
+        {
+          "title": "Live response limitation",
+          "body": "Our direct fetch of the application destination did not return readable page content. That result neither proves an outage nor proves a successful device session, so we make no uptime or live-functioning guarantee."
+        },
+        {
+          "title": "Not the official service",
+          "body": "This page has no affiliation, sponsorship or endorsement from Jumpa. We do not imitate its interface, display official badges as our own, or place a login box here."
+        },
+        {
+          "title": "No account or payment boundary",
+          "body": "Nothing on this site asks for a password, Google token or payment card. Following the outbound link hands you directly to the external destination."
+        },
+        {
+          "title": "A different service: Chatib",
+          "body": "Some searches cross over with general browser-chat sites. Chatib’s homepage, read on 28 December 2026, describes guest rooms rather than Jumpa’s published Google sign-in flow; Chatib is a separate operator and not an alternative address for this entry."
+        },
+        {
+          "title": "Aggregate measurement on this site",
+          "body": "We use aggregate, cookieless counts to understand guide visits and outbound-link attempts. Details are in our [Privacy Notice](/privacy/) and [Cookie Notice](/cookies/), and outbound navigation does not depend on analytics loading."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Official sources and method",
+      "body": "We base factual claims about Jumpa on its own public pages rather than user reviews or scraped directories. Those Indonesian-language pages are summarised here in plain English, with links you can inspect yourself.",
+      "items": [
+        {
+          "title": "Jumpa official homepage",
+          "body": "The [Jumpa homepage](https://jumpa.chat/) publishes the app link, Google sign-in and age notice, profile visibility rules, safety tools and retention period. Read and checked on 28 December 2026."
+        },
+        {
+          "title": "Official browser-access guide",
+          "body": "The [Ngobrol tanpa install page](https://jumpa.chat/ngobrol-tanpa-install/) documents browser opening, home-screen steps, notification conditions and the absence of a native store app. Checked on 28 December 2026."
+        },
+        {
+          "title": "Anchor-link behaviour reference",
+          "body": "For the standard external-link mechanism used on this page, see [MDN’s HTML anchor reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a). It documents ordinary hyperlink navigation rather than any Jumpa policy."
+        },
+        {
+          "title": "What we deliberately leave out",
+          "body": "We do not show customer logos, star ratings, invented usage counts or a fabricated preview of a conversation. No verifiable review corpus or interface screenshot set was available for this guide."
+        }
+      ]
+    },
+    {
+      "id": "open-jumpa",
+      "title": "Ready to open Jumpa?",
+      "body": "Check the conditions above once more, then [open the official Jumpa entry](https://app.jumpa.chat/) in your browser tab."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does Jumpa post anything to my Google account?",
+      "answer": "No, according to Jumpa’s official FAQ. It says Google sign-in is used to secure accounts and reduce fake or duplicate accounts, and that Jumpa does not post anything to a user’s Google account. This guide never receives Google credentials because sign-in happens only after you leave for the official destination."
+    },
+    {
+      "question": "What happens if I close my browser during or after a visit?",
+      "answer": "Jumpa’s browser guide says your account remains stored on Jumpa rather than disappearing when the browser closes. Open the web address again and sign in with Google to continue from your friends list. Closing a tab therefore does not itself delete the account or the friends associated with it."
+    },
+    {
+      "question": "Is a VIP subscription required to start chatting?",
+      "answer": "Jumpa’s official FAQ says finding chat partners and chatting can be used for free, while an optional VIP subscription adds extra features. Paying for VIP is not a requirement to begin. Any optional subscription offer you see after leaving belongs to the official service, not to this free independent guide."
+    },
+    {
+      "question": "Why can’t I paste a web link into a new random chat?",
+      "answer": "Jumpa’s official homepage says opening random chats block messages containing links or domain names, including disguised spellings, before they are sent. That restriction is part of the service’s approach to stranger-chat safety, not a fault in your browser or a problem with this guide."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "App Jumpa Chat: official link and sign-in guide",
+        "author": {
+          "@type": "Organization",
+          "name": "App Jumpa Chat"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "App Jumpa Chat"
+        },
+        "dateModified": "2026-12-28"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Jumpa post anything to my Google account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, according to Jumpa’s official FAQ. It says Jumpa does not post anything to a user’s Google account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I close my browser during or after a visit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your account remains stored on Jumpa; signing in again with Google returns you to your friends list."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a VIP subscription required to start chatting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Basic chatting is described as free, and the VIP subscription is optional."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can’t I paste a web link into a new random chat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jumpa blocks links and domain names in opening random chats before they are sent."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

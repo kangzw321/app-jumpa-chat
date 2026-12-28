@@ -1,0 +1,23 @@
+# Site memory
+
+<!-- site-memory/1 -->
+
+What this site's agents (the engineer, its repairs, the designer and the maker) decided and learned, so a mistake fixed once stays fixed.
+Every build, repair and design run reads it first. It is your file: edit, add or delete any line, and add sections of your own.
+One line per entry: `- date · what — why: reason (from where)`.
+An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
+
+## Owner decisions
+_(none yet)_
+
+## Never do
+_(none yet)_
+
+## Product decisions
+- 2026-12-28 · 本站是 Jumpa 官方入口的独立核对指南，首屏只提供真实地址、使用前提与官方外链，不收集登录凭据或伪装聊天界面。 — why: 产品方案与冻结文案明确排除账户、配对、下载和官方镜像；这能避免后续构建把地址卡误做成登录或聊天工具。 (from run_8f222d1c-eb5)
+
+## Open issues
+_(none yet)_
+
+## Lessons
+_(none yet)_

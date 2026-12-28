@@ -1,0 +1,575 @@
+{
+  "title": "App Jumpa Chat: Official Link and Sign-In Guide",
+  "description": "Independent guide to Jumpa’s official browser address (app.jumpa.chat), Google sign-in and 18+ rules, no-download access, and a direct link to open it.",
+  "brandName": "App Jumpa Chat",
+  "domain": "app-jumpa-chat.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "App Jumpa Chat: Official Link and Sign-In Guide",
+    "description": "App Jumpa Chat is an independent guide to the official Jumpa address (app.jumpa.chat), Google sign-in, 18+ entry rules and no-download browser access.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "App Jumpa Chat",
+    "role": "home",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:b274241d9d8ab92d74df5551dcbdc40cbbceded50c5e7885f4aa8a5e2c5745aa",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-28"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "App Jumpa Chat Privacy Notice",
+    "description": "How App Jumpa Chat handles contact messages, visit statistics, cookies and external links, and how to request deletion or use browser privacy controls.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "82308b3b60831551834fe5836b405d34674cd6a4f8836b542a99de51d9a5b10a",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f4b787df818e58fe0be91e4f8d16a35dbe68c3dd6108f111f83a6a5ab5b86f09",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-28"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "App Jumpa Chat Contact",
+    "description": "Contact App Jumpa Chat through the message form to report a guide error, ask a privacy question or flag a site problem. See what details help us act.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "App Jumpa Chat Contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "db0f96ca53a5d7312407cb59bcc92012a640a077b3c86eb8a67adc1eea9d9103",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:e316829da5c2c29142186cce3406f49a2d47c670c10515f70f539c1fb1b5e4d6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-28"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "App Jumpa Chat Terms of Use",
+    "description": "Terms for using App Jumpa Chat, an independent guide to Jumpa’s official link and sign-in, covering external sites, acceptable use and liability limits.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "App Jumpa Chat Terms of Use",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "18743414288cc809dd7ec52a0a174f3c4d762693ce928e4c452566691e351d76",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:545016237707b5c0272165ff34171d9d41643a01b6ba4445b40b11b516337aa6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-28"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "App Jumpa Chat Cookie Notice",
+    "description": "How App Jumpa Chat uses cookies and browser storage for site operation and visit statistics, plus steps to clear or block them in your browser.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "App Jumpa Chat Cookie Notice",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "0123b409d8592713bf30f8ea858fbfcf9d05e3f824a99d90c3aab04c3e3132f7",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:36f3260025c3a996a3fec7920c9bf9d7bdb110a4d9eb2bae772bc8851e74c026",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-28"
+  }
+],
+  "nav": [
+  {
+    "label": "Guide",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#eaf4f1",
+  "surface": "#ffffff",
+  "text": "#12363c",
+  "accent": "#006d75",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    ""
+  ],
+  "typeScale": 1.45,
+  "headingWeight": 650,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1180,
+  "colors": {
+    "background": "#eaf4f1",
+    "surface": "#ffffff",
+    "text": "#12363c",
+    "accent": "#006d75",
+    "secondary": "#d7f45b",
+    "gradient": {
+      "angle": 195,
+      "from": "#cee4e2",
+      "to": "#a4cccc"
+    },
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'Sofia Sans', 'Public Sans', sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "cards": "",
+    "table": "",
+    "faq": "",
+    "actions": "",
+    "prose": "",
+    "media": ""
+  },
+  "aestheticDirection": "petrol address checkpoint",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.05,
+      "section": 1.15
+    },
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.65,
+      "distance": 0.5,
+      "ease": "cubic-bezier(0.2,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "The right address, before anything else.",
+    "lede": "Verify Jumpa’s official browser address, Google sign-in and 18+ requirement, then follow one direct link with nothing to install."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "深青绿开场，居中紧凑标题与一句独立性说明，下方是一张大型浅底分段地址卡；卡内依次给真实 code 地址、三个前提、官方外",
+        "emphasis": "lead"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "entry",
+            "label": "Check the address",
+            "span": 7
+          },
+          {
+            "type": "table",
+            "source": "entry",
+            "label": "Parts of the published web address",
+            "span": 5,
+            "mobilePresentation": "cards"
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "variant": "按登录与资料可见性分组的文本卡，不做账号表单。",
+        "source": "sign-in"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "browser-access",
+            "span": 7
+          },
+          {
+            "type": "media",
+            "source": "browser-access",
+            "label": "Browser shortcut illustration",
+            "span": 5
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "variant": "纯文本服务事实组，不伪造聊天气泡。",
+        "source": "what-jumpa-does"
+      },
+      {
+        "type": "cards",
+        "variant": "独立身份、实测限制和测量边界的安静阅读组。",
+        "source": "checking"
+      },
+      {
+        "type": "prose",
+        "variant": "带真实外链与核对日期的短列表。",
+        "source": "sources"
+      },
+      {
+        "type": "faq",
+        "variant": "单栏完整答案手风琴。"
+      },
+      {
+        "type": "actions",
+        "variant": "页面最后一个动作，直接打开官方入口，不新增优惠或跳转到站内其他页。",
+        "source": "open-jumpa"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Contact H1 与冻结的存储、回复限制导语组成紧凑页头，不做营销开场。",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "actions",
+              "variant": "真正的 data-shipsite-contact 消息表单，包含必填消息、可选回复地址、Send message 主按",
+              "span": 5
+            },
+            {
+              "type": "prose",
+              "variant": "四类适合来信的事项完整排版，与表单相邻但不过早重复字段提示。",
+              "source": "good-reasons-to-write",
+              "span": 7
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "消息如何审阅、可选回复方式与禁止发送凭据的说明保持同一阅读边线。",
+          "source": "response-expectations"
+        },
+        {
+          "type": "prose",
+          "variant": "明确本站不能处理的官方账户、匹配与政策问题，并保留回首页指南的链接。",
+          "source": "outside-our-help",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Privacy Notice 的紧凑法律页头，沿用首页字体与色彩。",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "scope-and-controller"
+        },
+        {
+          "type": "prose",
+          "source": "information-we-handle"
+        },
+        {
+          "type": "prose",
+          "source": "jumpa-account-data"
+        },
+        {
+          "type": "prose",
+          "source": "choices-retention-rights"
+        },
+        {
+          "type": "prose",
+          "source": "age-and-updates"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Terms of Use 的紧凑法律页头，导语与后续小节共享同一阅读边线。",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "independent-status"
+        },
+        {
+          "type": "prose",
+          "source": "age-and-external-services"
+        },
+        {
+          "type": "prose",
+          "source": "acceptable-use"
+        },
+        {
+          "type": "prose",
+          "source": "ownership-and-liability"
+        },
+        {
+          "type": "prose",
+          "source": "changes-and-contact"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "Cookie Notice 的紧凑法律页头，不添加同意横幅或虚假开关。",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "what-storage-means"
+        },
+        {
+          "type": "prose",
+          "source": "storage-categories"
+        },
+        {
+          "type": "prose",
+          "source": "manage-cookies"
+        },
+        {
+          "type": "prose",
+          "source": "questions-about-tracking"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "b8cc61cfcd987a49b57c1f8fc35c4ef08eb4473a1ab6607325a4e3702ec3f25f",
+  "assetPlan": [
+  {
+    "path": "/images/entities/url-protocol.svg",
+    "subject": "Protocol",
+    "purpose": "",
+    "alt": "Protocol",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "url-protocol",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/url-subdomain.svg",
+    "subject": "Subdomain",
+    "purpose": "",
+    "alt": "Subdomain",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "url-subdomain",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/url-domain.svg",
+    "subject": "Domain",
+    "purpose": "",
+    "alt": "Domain",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "url-domain",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#EAF4F1;--surface:#FFFFFF;--text:#12363C;--muted:#365A60;--accent:#006D75;--on-accent:#FFFFFF;--secondary:#D7F45B;--on-secondary:#12363C;--hero:#0D4B55;--hero-text:#F7FCFA;--line:#86A9AA;--radius:22px;--radius-inner:12px}html{background:var(--background);color-scheme:light}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.65}h1,h2,h3{font-family:'Sofia Sans','Public Sans',sans-serif;font-weight:650;letter-spacing:-0.015em;text-wrap:balance}p,li{text-wrap:pretty}a{color:inherit;text-decoration-thickness:2px;text-underline-offset:0.18em}a:hover{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.ss-header :focus-visible,.ss-hero :focus-visible,.ss-closing :focus-visible{outline-color:var(--secondary)}code{font-family:'IBM Plex Mono',monospace;overflow-wrap:anywhere}.address-line{font-family:'Public Sans',sans-serif;overflow-wrap:anywhere}.address-line code{font-family:'IBM Plex Mono',monospace}.ss-header{background:var(--hero);color:var(--hero-text)}.ss-header a{color:inherit}.ss-header a:hover{color:var(--secondary)}.ss-footer{background:var(--background);color:var(--text)}.ss-hero{background:var(--hero);color:var(--hero-text)}.ss-hero h1,.ss-hero h2,.ss-hero p{color:inherit}.ss-hero .ss-tool h2,.ss-hero .ss-tool p{color:var(--text)}.ss-hero .ss-tool .condition-detail,.ss-hero .ss-tool .independent-note{color:var(--muted)}.ss-tool,.ss-card{background:var(--surface);color:var(--text);border:0;border-radius:var(--radius);box-shadow:none}.ss-tool .ss-tool-part,.ss-field,.ss-detail{background:var(--background);border-radius:var(--radius-inner)}.ss-primary{background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:12px;box-shadow:none;font-weight:700}.ss-hero .ss-primary{background:var(--secondary);color:var(--on-secondary);border-color:var(--secondary)}.ss-primary:hover{filter:brightness(0.88);transform:translateY(-2px)}.ss-hero .ss-primary:hover{color:var(--on-secondary)}.ss-primary:active{filter:brightness(0.76);transform:translateY(1px)}.ss-secondary{background:transparent;color:var(--accent);border:2px solid var(--accent);border-radius:12px}.ss-secondary:hover{background:var(--accent);color:var(--on-accent)}input,textarea,select{background:var(--surface);color:var(--text);border:2px solid var(--line);border-radius:12px}input:hover,textarea:hover,select:hover{border-color:var(--accent)}input:focus,textarea:focus,select:focus{border-color:var(--accent)}.ss-table{background:var(--surface);border-radius:var(--radius-inner)}.ss-table th{background:var(--hero);color:var(--hero-text)}.ss-table tr:nth-child(even){background:var(--background)}.ss-faq details{background:var(--surface);border-radius:var(--radius-inner)}.ss-faq summary{cursor:pointer;font-weight:650}.ss-closing{background:var(--hero);color:var(--hero-text)}::selection{background:var(--secondary);color:var(--on-secondary)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Guide",
+    "links": [
+      {
+        "label": "Official link guide",
+        "href": "/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "Privacy Notice",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Notice",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "App Jumpa Chat is an independent guide and is not affiliated with, sponsored or endorsed by Jumpa. No passwords, Google tokens or payment details are requested here."
+}
