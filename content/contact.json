@@ -1,0 +1,84 @@
+{
+  "title": "App Jumpa Chat Contact",
+  "description": "Contact App Jumpa Chat through the message form to report a guide error, ask a privacy question or flag a site problem. See what details help us act.",
+  "h1": "Contact",
+  "heroText": "Use the message form on this page to reach the owner of App Jumpa Chat. Messages are stored for the site owner to review; replies are not immediate, and there is no guaranteed response time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "good-reasons-to-write",
+      "title": "What to write about",
+      "body": "A useful message tells us which guide page you read and what you were trying to do. Include only personal information that is needed to answer your request.",
+      "items": [
+        {
+          "title": "A wrong link or guide step",
+          "body": "Give the page address, the link or wording you followed, what happened, and what you expected instead. A screenshot without private details can help explain a mismatch."
+        },
+        {
+          "title": "A site display or access problem",
+          "body": "Include your browser and device type, the page address and whether the problem happened again after reopening the page. Leave out passwords and account codes."
+        },
+        {
+          "title": "Privacy or deletion request",
+          "body": "Say whether you want access, correction or deletion of a message you sent us, and give the approximate date and topic so we can find it."
+        },
+        {
+          "title": "A suggestion or rights concern",
+          "body": "Describe the change or material you mean and link to the specific guide section. For rights concerns, explain the material and the basis of your concern clearly."
+        }
+      ]
+    },
+    {
+      "id": "response-expectations",
+      "title": "How messages are reviewed",
+      "body": "The site owner reads messages through the site’s stored inbox rather than a public chat. We may reply using the contact detail you supplied, or use your note solely to correct a page.",
+      "items": [
+        {
+          "title": "Include a reply route only if wanted",
+          "body": "If you want a direct response, provide a contact address you check. If you omit one, we can still review and act on factual corrections."
+        },
+        {
+          "title": "Never send credentials",
+          "body": "Do not include a Google password, session code, payment card number or private message transcript from another person. We never need them to fix this guide."
+        }
+      ]
+    },
+    {
+      "id": "outside-our-help",
+      "title": "What we cannot help with",
+      "body": "We are an independent guide and have no access to Jumpa’s user database, Google account systems or moderation tools. We cannot act on your behalf inside those services.",
+      "items": [
+        {
+          "title": "Account and sign-in problems",
+          "body": "We cannot reset a password, recover a Google account, change a display name or date of birth, or approve a blocked sign-in on app.jumpa.chat."
+        },
+        {
+          "title": "Matches, friends and moderation",
+          "body": "Reports about another person, removed friends, conversation history or account restrictions must go through Jumpa’s own in-service or official website channels."
+        },
+        {
+          "title": "Official policy decisions",
+          "body": "We cannot waive age rules, change Jumpa’s terms or confirm why an external page is unavailable. Start with our [official link guide](/) if you only need to verify the destination."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "App Jumpa Chat Contact",
+    "description": "Contact App Jumpa Chat through the message form to report a guide error, ask a privacy question or flag a site problem.",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://site.example/contact/"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "App Jumpa Chat"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "App Jumpa Chat"
+    }
+  }
+}

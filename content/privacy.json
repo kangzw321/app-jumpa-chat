@@ -1,0 +1,100 @@
+{
+  "title": "App Jumpa Chat Privacy Notice",
+  "description": "How App Jumpa Chat handles contact messages, visit statistics, cookies and external links, and how to request deletion or use browser privacy controls.",
+  "h1": "Privacy Notice",
+  "heroText": "App Jumpa Chat is an independent guide to finding Jumpa’s official address and sign-in page. This policy covers information handled by this guide site, not the chat service you reach after leaving it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "scope-and-controller",
+      "title": "Scope of this notice",
+      "body": "App Jumpa Chat is an independent guide run by its owner and is not affiliated with Jumpa. It explains what happens on these guide pages before you follow a link elsewhere.",
+      "items": [
+        {
+          "title": "What this site is",
+          "body": "We publish directions, checks and sign-in guidance. We do not operate the chat rooms, matching, friend lists or user accounts described on the guide."
+        },
+        {
+          "title": "Where Jumpa begins",
+          "body": "The official homepage is https://jumpa.chat/. Its chat link opens app.jumpa.chat, the official address where Jumpa’s own policies and account controls apply."
+        }
+      ]
+    },
+    {
+      "id": "information-we-handle",
+      "title": "Information handled here",
+      "body": "You can read the guide without creating an account or giving us a name. We receive details only when you contact us or when your browser requests pages and scripts from the site.",
+      "items": [
+        {
+          "title": "Messages you send",
+          "body": "The contact form gives us your message and any reply details you include. We use them to investigate your report, answer your question or handle a privacy request."
+        },
+        {
+          "title": "Visit statistics",
+          "body": "Basic analytics record which pages are viewed, approximate visit sources and general device or browser information so we can spot broken pages and understand reader needs."
+        },
+        {
+          "title": "Browser storage",
+          "body": "Small amounts of site storage support page function, preferences and analytics measurement. Our [cookie notice](/cookies/) explains how to clear or block them."
+        }
+      ]
+    },
+    {
+      "id": "jumpa-account-data",
+      "title": "Data entered on Jumpa",
+      "body": "Following a link to Jumpa takes you to a separate service. Anything you enter there is submitted to that service, not collected by this guide.",
+      "items": [
+        {
+          "title": "Google sign-in",
+          "body": "Jumpa offers Google account sign-in on app.jumpa.chat. We never see or store your Google password, and you should enter credentials only after checking the browser’s address bar."
+        },
+        {
+          "title": "Profile details",
+          "body": "Jumpa’s published instructions ask for a display name, gender and date of birth after sign-in. Questions about correcting, exporting or deleting that profile belong to Jumpa’s support or privacy channel."
+        }
+      ]
+    },
+    {
+      "id": "choices-retention-rights",
+      "title": "Choices, retention and requests",
+      "body": "We keep contact correspondence only while handling the request and maintaining a reasonable record of the issue. Analytics and technical data are kept only as long as needed for measurement, security or troubleshooting.",
+      "items": [
+        {
+          "title": "Browser controls",
+          "body": "You can clear site data or block non-essential storage in browser settings. Blocking everything may remove saved preferences, but reading pages still works."
+        },
+        {
+          "title": "Deletion and access requests",
+          "body": "Use the form on our [contact page](/contact/) to ask what personal details from a message we hold or to request deletion, stating the approximate date you wrote."
+        },
+        {
+          "title": "External policies",
+          "body": "Our [terms of use](/terms/) explain the boundary between this guide and outside services. A link to Jumpa, Google or any other site never means we control its retention practices."
+        }
+      ]
+    },
+    {
+      "id": "age-and-updates",
+      "title": "Age and updates",
+      "body": "This guide contains general information and no member accounts. The Jumpa service itself states that it is for people who are 18 or older. We revise this notice when site practices change and publish the updated text here."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "App Jumpa Chat Privacy Notice",
+    "description": "How App Jumpa Chat handles contact messages, visit statistics, cookies and external links.",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://site.example/privacy/"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "App Jumpa Chat"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "App Jumpa Chat"
+    }
+  }
+}

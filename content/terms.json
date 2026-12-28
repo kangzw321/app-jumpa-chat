@@ -1,0 +1,82 @@
+{
+  "title": "App Jumpa Chat Terms of Use",
+  "description": "Terms for using App Jumpa Chat, an independent guide to Jumpa’s official link and sign-in, covering external sites, acceptable use and liability limits.",
+  "h1": "Terms of Use",
+  "heroText": "These terms govern your use of App Jumpa Chat, an independent guide run by its owner. By reading or using the site, you agree to use its content lawfully and understand its limits.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "independent-status",
+      "title": "An independent guide",
+      "body": "App Jumpa Chat is not Jumpa, is not operated by Jumpa and is not endorsed or sponsored by it. Names and links appear only to identify the service readers are looking for.",
+      "items": [
+        {
+          "title": "Information, not the chat service",
+          "body": "We explain where the official homepage is and how browser sign-in works. We do not provide accounts, matching, messaging, storage of chat profiles or moderation."
+        },
+        {
+          "title": "No professional advice",
+          "body": "Guide pages are general information, not legal, safety, financial or technical support advice tailored to your situation."
+        }
+      ]
+    },
+    {
+      "id": "age-and-external-services",
+      "title": "Age and external services",
+      "body": "Our pages are general reference material, but Jumpa states that its own service is for people 18 or older. You must meet the destination’s rules before you sign in."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Using this site fairly",
+      "body": "You may read and share links to our pages for personal, non-commercial reference. You must not interfere with the site or misrepresent its independence.",
+      "items": [
+        {
+          "title": "Do not disrupt access",
+          "body": "Do not probe for vulnerabilities without permission, overload pages, automate abusive scraping or try to alter content or analytics."
+        },
+        {
+          "title": "Do not impersonate the site",
+          "body": "Do not copy our pages in a way that suggests official status, false endorsement or affiliation with Jumpa or App Jumpa Chat."
+        }
+      ]
+    },
+    {
+      "id": "ownership-and-liability",
+      "title": "Ownership and responsibility",
+      "body": "Original guide text and page design belong to this site, while Jumpa and Google names belong to their respective owners. We describe third-party marks only for identification.",
+      "items": [
+        {
+          "title": "Changes on external sites",
+          "body": "External pages, sign-in screens and age or profile requirements can change without notice. We correct known guide errors but do not warrant uninterrupted accuracy or availability."
+        },
+        {
+          "title": "Limit of liability",
+          "body": "To the extent permitted by applicable law, this site and its owner are not liable for losses arising from decisions made on external services, reliance on outdated guide text or temporary site interruptions. Nothing here excludes liability that cannot lawfully be excluded."
+        }
+      ]
+    },
+    {
+      "id": "changes-and-contact",
+      "title": "Changes and questions",
+      "body": "We may update these terms when the guide, its features or applicable obligations change, and the version published here is the one in effect. Questions about these terms can be sent through the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "App Jumpa Chat Terms of Use",
+    "description": "Terms for using App Jumpa Chat, an independent guide to Jumpa’s official link and sign-in.",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://site.example/terms/"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "App Jumpa Chat"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "App Jumpa Chat"
+    }
+  }
+}
