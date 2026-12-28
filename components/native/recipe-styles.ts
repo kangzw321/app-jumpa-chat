@@ -1,6 +1,34 @@
-// The site's own visual recipe, written by the design stage and owned by the
-// site's engineer from then on. PageRenderer links it in every page's <head>.
-// The page's geometry is the platform's layout kit (app/frame.css); the site's
-// look is this recipe and the styles its engineer writes. Rules that fetch,
-// execute or cover the page are not allowed in it.
-export const recipeStyles: string = ":root{--background:#EAF4F1;--surface:#FFFFFF;--text:#12363C;--muted:#365A60;--accent:#006D75;--on-accent:#FFFFFF;--secondary:#D7F45B;--on-secondary:#12363C;--hero:#0D4B55;--hero-text:#F7FCFA;--line:#86A9AA;--radius:22px;--radius-inner:12px}html{background:var(--background);color-scheme:light}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.65}h1,h2,h3{font-family:'Sofia Sans','Public Sans',sans-serif;font-weight:650;letter-spacing:-0.015em;text-wrap:balance}p,li{text-wrap:pretty}a{color:inherit;text-decoration-thickness:2px;text-underline-offset:0.18em}a:hover{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.ss-header :focus-visible,.ss-hero :focus-visible,.ss-closing :focus-visible{outline-color:var(--secondary)}code{font-family:'IBM Plex Mono',monospace;overflow-wrap:anywhere}.address-line{font-family:'Public Sans',sans-serif;overflow-wrap:anywhere}.address-line code{font-family:'IBM Plex Mono',monospace}.ss-header{background:var(--hero);color:var(--hero-text)}.ss-header a{color:inherit}.ss-header a:hover{color:var(--secondary)}.ss-footer{background:var(--background);color:var(--text)}.ss-hero{background:var(--hero);color:var(--hero-text)}.ss-hero h1,.ss-hero h2,.ss-hero p{color:inherit}.ss-hero .ss-tool h2,.ss-hero .ss-tool p{color:var(--text)}.ss-hero .ss-tool .condition-detail,.ss-hero .ss-tool .independent-note{color:var(--muted)}.ss-tool,.ss-card{background:var(--surface);color:var(--text);border:0;border-radius:var(--radius);box-shadow:none}.ss-tool .ss-tool-part,.ss-field,.ss-detail{background:var(--background);border-radius:var(--radius-inner)}.ss-primary{background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:12px;box-shadow:none;font-weight:700}.ss-hero .ss-primary{background:var(--secondary);color:var(--on-secondary);border-color:var(--secondary)}.ss-primary:hover{filter:brightness(0.88);transform:translateY(-2px)}.ss-hero .ss-primary:hover{color:var(--on-secondary)}.ss-primary:active{filter:brightness(0.76);transform:translateY(1px)}.ss-secondary{background:transparent;color:var(--accent);border:2px solid var(--accent);border-radius:12px}.ss-secondary:hover{background:var(--accent);color:var(--on-accent)}input,textarea,select{background:var(--surface);color:var(--text);border:2px solid var(--line);border-radius:12px}input:hover,textarea:hover,select:hover{border-color:var(--accent)}input:focus,textarea:focus,select:focus{border-color:var(--accent)}.ss-table{background:var(--surface);border-radius:var(--radius-inner)}.ss-table th{background:var(--hero);color:var(--hero-text)}.ss-table tr:nth-child(even){background:var(--background)}.ss-faq details{background:var(--surface);border-radius:var(--radius-inner)}.ss-faq summary{cursor:pointer;font-weight:650}.ss-closing{background:var(--hero);color:var(--hero-text)}::selection{background:var(--secondary);color:var(--on-secondary)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}";
+export const recipeStyles = `
+:root{--background:#EAF4F1;--surface:#FFFFFF;--text:#12363C;--accent:#006D75;--secondary:#D7F45B;--hero:#0D4B55;--on-accent:#FFFFFF;--on-secondary:#12363C;--muted:#45656A;--line:#8BA8A6;--radius:22px;--radius-control:10px;--focus:#D7F45B}
+html{background:var(--hero);color:var(--text);font-family:'Public Sans Variable',system-ui,sans-serif;line-height:1.65}
+body{background:var(--hero);color:var(--text)}
+h1,h2,h3{font-family:'Sofia Sans Variable','Public Sans Variable',sans-serif;font-weight:650;letter-spacing:-.015em;line-height:1.08;text-wrap:balance}
+p,li{text-wrap:pretty}
+a{color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.18em}
+a:hover{color:#004B52}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+::selection{background:var(--secondary);color:var(--text)}
+.ss-header,.ss-hero{background:var(--hero);color:#F7FCFA}
+.ss-header h1,.ss-header a,.ss-hero h1,.ss-hero h2,.ss-hero p{color:#F7FCFA}
+.ss-header a:hover{color:var(--secondary)}
+.ss-brand{font-family:'Sofia Sans Variable','Public Sans Variable',sans-serif;font-weight:650}
+.ss-brand svg{display:block}
+.ss-tool{background:var(--surface);color:var(--text);border-radius:var(--radius)}
+.destination-label{font-weight:600;color:#355B60}
+.address-line{font-family:'IBM Plex Mono',monospace;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.address-segment{background:#D5E8E4;color:var(--text);border-radius:10px}
+.address-segment-current{background:var(--secondary);color:var(--text)}
+.address-punctuation{color:#355B60}
+.condition-list{list-style:none}
+.condition-list li{border-radius:14px;background:#EAF4F1;color:var(--text)}
+.condition-name{font-family:'Sofia Sans Variable','Public Sans Variable',sans-serif;font-weight:650}
+.condition-detail{color:#45656A}
+.ss-primary{appearance:none;border:2px solid var(--accent);border-radius:var(--radius-control);background:var(--accent);color:var(--on-accent);font-family:'Public Sans Variable',system-ui,sans-serif;font-weight:700;cursor:pointer;text-decoration:none;transition:background-color 160ms ease,border-color 160ms ease,transform 160ms ease}
+.ss-primary:hover{background:#00575E;border-color:#00575E;color:#FFFFFF}
+.ss-primary:active{background:#00434A;border-color:#00434A;color:#FFFFFF;transform:translateY(2px)}
+.ss-hero .ss-primary{background:var(--secondary);border-color:var(--secondary);color:var(--on-secondary)}
+.ss-hero .ss-primary:hover{background:#BDE438;border-color:#BDE438;color:var(--on-secondary)}
+.ss-hero .ss-primary:active{background:#A9CD2D;border-color:#A9CD2D;color:var(--on-secondary)}
+.independent-note{color:#45656A}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+`;

@@ -16,6 +16,9 @@
     "cf-preview": "opennextjs-cloudflare preview"
   },
   "dependencies": {
+    "@fontsource-variable/public-sans": "^6.0.1",
+    "@fontsource-variable/sofia-sans": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
     "@opennextjs/cloudflare": "1.20.16",
     "fflate": "0.8.3",
     "next": "16.4.5",

@@ -196,12 +196,77 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import { handleShipsiteAuth } from './lib/shipsite-auth.mjs';
+import { handleShipsiteRelay } from './lib/shipsite-relay.mjs';
 export default {
   async fetch(request, env, ctx) {
+    const auth = await handleShipsiteAuth(request, env, ctx);
+    if (auth) return auth;
+    const relay = await handleShipsiteRelay(request, env, ctx);
+    if (relay) return relay;
+    const previewHeaders = env.SHIPSITE_ENVIRONMENT === 'preview' ? {'X-Robots-Tag':'noindex, nofollow'} : {};
     const secureUrl = httpsRedirectFor(request.url);
-    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { ...previewHeaders, Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
-    if (canonical) return Response.redirect(canonical, 308);
+    if (canonical) return Response.redirect(canonical, 301);
+    const url = new URL(request.url);
+    if (url.pathname === '/api/_site/contact') {
+      const fail = (status,error) => Response.json({ok:false,error},{status});
+      if (request.method !== 'POST') return fail(405,'method_not_allowed');
+      const body = new Uint8Array(16384);
+      let size = 0, data;
+      try {
+        const reader = request.body?.getReader();
+        while (reader) {
+          const {done,value} = await reader.read();
+          if (done) break;
+          if (size + value.byteLength > body.length) return fail(413,'request_too_large');
+          body.set(value,size); size += value.byteLength;
+        }
+        const type = request.headers.get('content-type') || 'application/json';
+        const raw = new Response(body.subarray(0,size), {headers:{'Content-Type':type}});
+        data = type.includes('form') ? Object.fromEntries(await raw.formData()) : await raw.json();
+      } catch { return fail(400,'invalid_request'); }
+      const message = typeof data?.message === 'string' ? data.message.trim() : '';
+      if (!message || Array.from(message).length > 5000) return fail(400,'invalid_message');
+      if (data.email != null && typeof data.email !== 'string') return fail(400,'invalid_email');
+      const email = data.email?.trim() || '';
+      if (email && (email.length > 320 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return fail(400,'invalid_email');
+      try {
+        const qaVisit = request.headers.get('x-shipsite-qa-visit');
+        const ip = qaVisit ? `qa:${qaVisit.slice(0,128)}` : request.headers.get('cf-connecting-ip') || 'local';
+        const hash = await crypto.subtle.digest('SHA-256',new TextEncoder().encode(ip));
+        const key = Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('');
+        const now = Math.floor(Date.now()/1000);
+        const db = env.DB;
+        const increment = seconds => db.prepare(`INSERT INTO contact_rate_limits(anonymous_key,window_start,window_seconds,request_count,expires_at) VALUES(?,?,?,1,?) ON CONFLICT(anonymous_key,window_start,window_seconds) DO UPDATE SET request_count=request_count+1`).bind(key,Math.floor(now/seconds)*seconds,seconds,(Math.floor(now/seconds)+1)*seconds);
+        const results = await db.batch([
+          db.prepare('DELETE FROM contact_rate_limits WHERE expires_at<=?').bind(now),
+          increment(3600),increment(86400),
+          db.prepare(`INSERT INTO shipsite_contact_messages(path,message,email,status,created_at) SELECT '/contact/',?,?,'new',? WHERE (SELECT request_count FROM contact_rate_limits WHERE anonymous_key=? AND window_seconds=3600)<=5 AND (SELECT request_count FROM contact_rate_limits WHERE anonymous_key=? AND window_seconds=86400)<=20`).bind(message,email||null,new Date().toISOString(),key,key)
+        ]);
+        if (!results[3].meta.changes) return fail(429,'rate_limited');
+        return Response.json({ok:true});
+      } catch { return fail(500,'storage_unavailable'); }
+    }
+    if (request.method === "POST" && url.pathname === "/api/_site/events") {
+      let payload;
+      try { payload = await request.json(); } catch { return Response.json({ ok: false }, { status: 400 }); }
+      const response = status => Response.json({ok:status===202},{status});
+      const name = payload?.name;
+      if (typeof name !== 'string' || !/^[a-z][a-z0-9_]{1,39}$/.test(name) || ['purchase','refund','checkout_started','checkout_completed'].includes(name)) return response(400);
+      const path = String(payload.path || '/').split(/[?#]/)[0].slice(0,256);
+      const props = {};
+      for(const [k,v] of Object.entries(payload.props || {})) {
+        if(!/^[a-z][a-z0-9_]{0,49}$/.test(k) || /sid|attempt_id|checkout|email|message|order_id|session|token|user_id/.test(k)) continue;
+        if(typeof v==='boolean'||typeof v==='number'||(typeof v==='string'&&v.length<=160&&!v.includes('@'))) props[k]=v;
+      }
+      try {
+        const id = crypto.randomUUID().replaceAll('-','').slice(0,16);
+        await env.DB.prepare('INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES(?,?,?,?,?,?)').bind(id,name,path,JSON.stringify(props),new Date().toISOString(),'').run();
+        return response(202);
+      } catch { return response(503); }
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -218,6 +283,7 @@ export default {
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");
+    if (preview) headers.set('X-Robots-Tag','noindex, nofollow');
     if (!preview) headers.set("X-Frame-Options", "DENY");
     else headers.delete("X-Frame-Options");
     headers.set("Referrer-Policy", referrerPolicyFor(request.url));
