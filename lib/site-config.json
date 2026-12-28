@@ -37,14 +37,14 @@
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "App Jumpa Chat Privacy Notice",
-      "description": "How App Jumpa Chat handles contact messages, visit statistics, cookies and external links, and how to request deletion or use browser privacy controls.",
-      "index": false,
+      "title": "Site Privacy Notice | App Jumpa Chat",
+      "description": "Site privacy explained: what App Jumpa Chat collects, how messages and visit statistics are used, browser storage, external services, and deletion choices.",
+      "index": true,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
       "role": "legal",
       "routeArchetype": "legal",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/privacy/",
@@ -60,7 +60,7 @@
       ],
       "copyContractRef": "copy:f4b787df818e58fe0be91e4f8d16a35dbe68c3dd6108f111f83a6a5ab5b86f09",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-28"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/contact/",
@@ -581,5 +581,8 @@
       ]
     }
   ],
-  "footerNote": "App Jumpa Chat is an independent guide and is not affiliated with, sponsored or endorsed by Jumpa. No passwords, Google tokens or payment details are requested here."
+  "footerNote": "App Jumpa Chat is an independent guide and is not affiliated with, sponsored or endorsed by Jumpa. No passwords, Google tokens or payment details are requested here.",
+  "analyticsTags": {
+    "ga4": "G-NGKH2MVE0K"
+  }
 }
