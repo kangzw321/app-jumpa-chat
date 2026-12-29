@@ -70,6 +70,7 @@ body:has(#not-found){background:var(--background)}
 .condition-detail,.independent-note{font-size:16px;line-height:1.45}
 .ss-hero .ss-tool-part .ss-primary{width:100%}
 .ss-hero-intro a{color:white}
+.ss-faq,.ss-faq-item{border-block:none}
 .guide-body,.site-main,body:has(.site-main){background:#EAF4F1}
 .ss-section.ss-band{background:#fff}
 .site-main,.guide-body{--focus:#006D75}
