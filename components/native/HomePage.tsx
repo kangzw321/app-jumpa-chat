@@ -25,6 +25,11 @@ export default function HomePage({config,content}:NativeRouteProps) {
     </section>
     <div className="guide-body">{content.sections.map((s,i)=>{
       const last=i===content.sections.length-1;
+      if (['sign-in', 'browser-access', 'sources'].includes(s.id)) {
+        return <div key={s.id} id={s.id} className="guide-part ss-container">
+          <Faq items={[{question: s.title, answer: <SectionCopy section={s} checked={ui.checkedOn}/>}]} />
+        </div>;
+      }
       return <div key={s.id} className="guide-part">
         {last && content.faq?.length ? <Section title={ui.faqTitle} id="faq"><Faq items={content.faq}/></Section>:null}
         <Section title={s.title} id={s.id} band={i%2===1} className={last?'return':'guide-section'}>
