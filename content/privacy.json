@@ -1,6 +1,6 @@
 {
-  "title": "App Jumpa Chat Privacy Notice",
-  "description": "How App Jumpa Chat handles contact messages, visit statistics, cookies and external links, and how to request deletion or use browser privacy controls.",
+  "title": "Site Privacy Notice | App Jumpa Chat",
+  "description": "Site privacy explained: what App Jumpa Chat collects, how messages and visit statistics are used, browser storage, external services, and deletion choices.",
   "h1": "Privacy Notice",
   "heroText": "App Jumpa Chat is an independent guide to finding Jumpa’s official address and sign-in page. This policy covers information handled by this guide site, not the chat service you reach after leaving it.",
   "ctas": [],
@@ -43,6 +43,33 @@
       "id": "jumpa-account-data",
       "title": "Data entered on Jumpa",
       "body": "Following a link to Jumpa takes you to a separate service. Anything you enter there is submitted to that service, not collected by this guide.",
+      "table": {
+        "caption": "Where your information goes",
+        "columns": ["Information", "Destination", "How it is used"],
+        "rows": [
+          {
+            "cells": [
+              "Contact message",
+              "This independent guide",
+              "To investigate a report, answer a question or handle a privacy request."
+            ]
+          },
+          {
+            "cells": [
+              "Visit statistics",
+              "This independent guide",
+              "To spot broken pages and understand reader needs."
+            ]
+          },
+          {
+            "cells": [
+              "Google sign-in and profile details",
+              "Jumpa at app.jumpa.chat",
+              "For the official service’s account access and profile, under its own policies."
+            ]
+          }
+        ]
+      },
       "items": [
         {
           "title": "Google sign-in",
@@ -82,8 +109,8 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "App Jumpa Chat Privacy Notice",
-    "description": "How App Jumpa Chat handles contact messages, visit statistics, cookies and external links.",
+    "headline": "Site Privacy Notice | App Jumpa Chat",
+    "description": "Site privacy explained: what App Jumpa Chat collects, how messages and visit statistics are used, browser storage, external services, and deletion choices.",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://site.example/privacy/"

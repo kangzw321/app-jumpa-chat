@@ -7,7 +7,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 export default function PrivacyPage({ config, content }: NativePageProps) {
   const strings = uiStringsFor(config.language);
   return <><SiteHeader config={config} /><main id="main" className="site-main legal-page privacy-page ss-container">
-    <header className="page-intro"><h1>{content.h1}</h1><CopyLines text={content.heroText} /></header>
+    <header className="page-intro"><h1 className="text-display">{content.h1}</h1><CopyLines text={content.heroText} /></header>
     <div className="legal-layout"><aside className="page-index" aria-label={strings.pageContents}><strong>{strings.pageContents}</strong>{content.sections.map((section) => <a key={section.id} href={`#${section.id}`}>{section.title}</a>)}</aside><div className="legal-sections">
       {content.sections.map((section, index) => {
         return <Section key={section.id} id={section.id} title={section.title}><SectionCopy section={section} checked={strings.checkedOn}/>{index === content.sections.length - 1 ? <a className="text-link legal-return" href="/#official-access">{strings.backToGuide}</a> : null}</Section>;
