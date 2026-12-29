@@ -12,6 +12,11 @@
   ],
   "sections": [
     {
+      "id": "address-choice",
+      "title": "Which address should I open?",
+      "body": "**Checking the age limit?** Read the rules on the Jumpa Chat official website at [https://jumpa.chat/](https://jumpa.chat/).\n**Ready to sign in?** If you’re 18 or older, open the Jumpa Chat web app at **https://app.jumpa.chat/** and sign in with Google.\n[Back to the official access link](#official-access)"
+    },
+    {
       "id": "entry",
       "title": "Check the address",
       "body": "The destination uses a secure HTTPS connection and an app subdomain on Jumpa’s domain. Reading those parts separately helps you recognise a typed address, a shortened link preview or a forwarded message without relying on a logo alone.",

@@ -60,7 +60,7 @@ body:has(#not-found){background:var(--background)}
 .ss-header :is(summary,button):active{background:#00282e}
 .ss-header details nav{background:#0D4B55;border-radius:14px}
 .ss-header a[aria-current]{text-decoration:underline;text-decoration-color:#D7F45B}
-.ss-hero .ss-tool .destination-label,.ss-hero .ss-tool .independent-note{color:#355B60}
+.ss-hero .ss-tool .address-line,.ss-hero .ss-tool .destination-label,.ss-hero .ss-tool .independent-note{color:#355B60}
 .ss-hero .ss-tool .destination-label{font-size:20px}
 .address-line{display:flex;align-items:center;justify-content:center;font-size:clamp(16px,1.85vw,28px)}
 .address-segment{padding:8px .28em}
