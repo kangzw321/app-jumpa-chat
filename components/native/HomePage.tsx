@@ -10,32 +10,20 @@ export default function HomePage({config,content}:NativeRouteProps) {
   const official='https://app.jumpa.chat/';
   const action=content.ctas.find(c=>c.href===official);
   return <><SiteHeader config={config}/><main id="main">
-    <section id="official-access" className="ss-hero ss-lines" data-split="" aria-labelledby="home-title">
-      <div className="ss-hero-head"><h1 id="home-title">{content.h1}</h1><p>{ui.disclosure}</p></div>
-      <div className="ss-hero-tool"><section className="ss-tool" aria-labelledby="destination-title">
-        <div className="ss-tool-body"><div className="ss-tool-part">
-          <h2 id="destination-title" className="destination-label">{ui.destination}</h2>
-          <p className="address-line">{official}</p>
-          <OfficialLink href={official} label={action?.label??ui.openJumpa}/>
-          <ul className="condition-list">{ui.conditions.map(([name,detail])=><li key={name}><span className="condition-name">{name}</span><br/><span className="condition-detail">{detail}</span></li>)}</ul>
-        </div></div>
+    <section id="official-access" className="ss-hero ss-lines" aria-labelledby="home-title">
+      <div className="ss-hero-head"><h1 id="home-title">{content.h1}</h1></div>
+      <div className="ss-hero-tool"><section className="ss-tool" data-shipsite-manual-tasks="" id="address">
+        <div className="ss-tool-body"><div className="ss-tool-part"><CopyLines className="address-lede" text={content.heroText}/><p className="address-line">Jumpa’s official address is <strong className="host">app.jumpa.chat</strong></p><div className="hero-actions"><OfficialLink href={official} label={action?.label??ui.openJumpa}/><p className="hero-disclosure">{ui.disclosure}</p></div></div></div>
       </section></div>
-      <div className="ss-hero-intro"><CopyLines text={content.heroText}/></div>
     </section>
-    <div className="guide-body">{content.sections.map((s,i)=>{
-      const last=i===content.sections.length-1;
-      if (['sign-in', 'browser-access', 'checking', 'sources'].includes(s.id)) {
-        return <div key={s.id} id={s.id} className="guide-part ss-container">
-          <Faq items={[{question: s.title, answer: <SectionCopy section={s} checked={ui.checkedOn}/>}]} />
-        </div>;
-      }
-      return <div key={s.id} className="guide-part">
-        {last && content.faq?.length ? <Section title={ui.faqTitle} id="faq"><Faq items={content.faq}/></Section>:null}
-        <Section title={s.title} id={s.id} band={i>0 && i%2===0} className={last?'return':'guide-section'}>
-          <SectionCopy section={s} checked={ui.checkedOn}/>
-          {last && <a className="ss-primary" href="#official-access">{ui.openJumpa}</a>}
-        </Section>
-      </div>;
-    })}</div>
+    <div className="guide-body">
+      {content.sections.map((s,i)=><Section key={s.id} title={s.title} id={s.id} band={i%2===1} className={`guide-section home-section home-${s.id}`}>
+        <SectionCopy section={s} checked={ui.checkedOn}/>
+      </Section>)}
+      <Section title={ui.faqTitle} id="faq" className="guide-section">
+        <Faq items={content.faq ?? []}/>
+        <a className="text-link legal-return" href="#official-access">{ui.backToAddress}</a>
+      </Section>
+    </div>
   </main><SiteFooter config={config}/></>;
 }

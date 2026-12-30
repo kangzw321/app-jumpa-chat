@@ -26,7 +26,7 @@ export default function ContactForm({ strings }: { strings: UIStrings }) {
   return <form className="contact-form" data-shipsite-contact onSubmit={submit} method="post" action="/api/_site/contact" noValidate>
     <label>{strings.message}<textarea name="message" rows={5} maxLength={5000} required readOnly={pending} /></label>
     <label>{strings.email}<input type="email" name="email" maxLength={320} autoComplete="email" readOnly={pending} /></label>
-    <button type="submit" aria-busy={pending} disabled={pending}>{pending ? strings.sending : strings.send}</button>
+    <button className="ss-primary" type="submit" aria-busy={pending} disabled={pending}>{pending ? strings.sending : strings.send}</button>
     <p data-shipsite-status role="status" aria-live="polite">{status}</p>
   </form>;
 }

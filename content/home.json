@@ -12,8 +12,13 @@
   ],
   "sections": [
     {
+      "id": "free",
+      "title": "Is App Jumpa Chat free?",
+      "body": "Yes. Finding people and chatting on Jumpa are free. VIP adds optional features. You don’t need to pay to start chatting."
+    },
+    {
       "id": "entry",
-      "title": "Check the address",
+      "title": "App Jumpa Chat official browser address",
       "body": "The official homepage introduces Jumpa; the external link above goes to the chat app itself. If you already have a tab open from a search result, check the address bar before going on.",
       "steps": [
         {
@@ -28,7 +33,7 @@
     },
     {
       "id": "sign-in",
-      "title": "What Jumpa asks for",
+      "title": "What happens on App Jumpa Chat",
       "body": "Jumpa’s first-time setup asks for a display name, date of birth and gender. The account step belongs to Jumpa and Google; this guide does not ask for credentials.",
       "items": [
         {
@@ -36,6 +41,11 @@
           "body": "Jumpa’s instructions do not ask you to create a new password for the chat service. If the question is what another person can see after setup, read the [login and profile visibility guide](/login/) before choosing a name."
         }
       ]
+    },
+    {
+      "id": "browser-access",
+      "title": "App Jumpa Chat: no Play Store or App Store listing",
+      "body": "Jumpa has no official Android or iPhone store listing. Open the browser address above instead of installing a Jumpa Chat APK with a similar name."
     },
     {
       "id": "sources",
@@ -57,6 +67,18 @@
     {
       "question": "Can I add Jumpa to my home screen?",
       "answer": "Yes. On iPhone, use Safari’s Share menu and choose Add to Home Screen. On Android, open Chrome’s menu and look for Add to Home screen or Install app, as described in Jumpa’s browser guide. This is optional."
+    },
+    {
+      "question": "Does Jumpa post anything to my Google account?",
+      "answer": "No. Jumpa says Google sign-in helps secure accounts and reduce fake or duplicate accounts. It does not post to your Google account."
+    },
+    {
+      "question": "What happens if I close my browser during or after a visit?",
+      "answer": "Jumpa keeps your account and friends list when you close the tab. Reopen Jumpa and sign in with Google to continue."
+    },
+    {
+      "question": "Why can’t I paste a web link into a new random chat?",
+      "answer": "Jumpa blocks links and domain names, including disguised spellings, at the start of a random chat. This is a safety measure, not a browser error."
     }
   ],
   "schema": {
@@ -89,6 +111,30 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. On iPhone, use Safari’s Share menu and choose Add to Home Screen. On Android, open Chrome’s menu and look for Add to Home screen or Install app, as described in Jumpa’s browser guide. This is optional."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Jumpa post anything to my Google account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Jumpa says Google sign-in helps secure accounts and reduce fake or duplicate accounts. It does not post to your Google account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I close my browser during or after a visit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jumpa keeps your account and friends list when you close the tab. Reopen Jumpa and sign in with Google to continue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can’t I paste a web link into a new random chat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jumpa blocks links and domain names, including disguised spellings, at the start of a random chat. This is a safety measure, not a browser error."
             }
           }
         ]

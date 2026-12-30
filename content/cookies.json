@@ -1,24 +1,30 @@
 {
-  "title": "App Jumpa Chat Cookie Notice",
-  "description": "Learn how to check and clear browser storage for this guide separately from Jumpa or Google.",
-  "h1": "Cookie Notice",
-  "heroText": "App Jumpa Chat is an independent site run by its owner and is not affiliated with Jumpa.",
+  "title": "Cookie Policy — App Jumpa Chat",
+  "description": "Cookie Policy for App Jumpa Chat: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for App Jumpa Chat. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "browser",
-      "title": "Check this site's storage",
-      "body": "Search your browser settings for site data and select appjumpachat.com to check for stored data or remove it. See the [Privacy Notice](/privacy/) for information sent through the contact form."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "linked-sites",
-      "title": "Storage on other sites",
-      "body": "Check storage for Jumpa and Google separately. Clearing data for this guide does not clear data stored by those sites."
+      "id": "storage",
+      "title": "Check browser storage",
+      "body": "Search your browser’s site data settings for appjumpachat.com to check or remove stored data. This does not clear data stored separately by Jumpa or Google or delete a message sent through this guide. See the [Privacy Policy](/privacy/) for deletion requests."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://appjumpachat.com/cookies/"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-30"
   }
 }
