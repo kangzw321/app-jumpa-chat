@@ -1,11 +1,11 @@
 {
   "name": "App Jumpa Chat",
   "short_name": "App Jumpa Chat",
-  "description": "Independent guide to Jumpa’s official browser address (app.jumpa.chat), Google sign-in and 18+ rules, no-download access, and a direct link to open it.",
+  "description": "Independent guide to the official Jumpa Chat web address at app.jumpa.chat, plus practical safety steps for verification codes and unfamiliar links.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#eaf4f1",
-  "theme_color": "#eaf4f1",
+  "background_color": "#ffea61",
+  "theme_color": "#ffea61",
   "icons": [
     {
       "src": "/favicon.svg",

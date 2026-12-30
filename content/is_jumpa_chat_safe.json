@@ -1,0 +1,262 @@
+{
+  "title": "App Jumpa Chat: Is Jumpa Chat Safe?",
+  "description": "Is Jumpa Chat safe? Use this free safety guide to judge requests from strangers and decide what to do if you already shared something.",
+  "h1": "Is Jumpa Chat Safe? A Safety Guide",
+  "heroText": "Is Jumpa Chat safe? Treat a match as a conversation with a stranger, not as someone whose identity you know. Use this free guide to decide what to keep private and what to do if a chat takes an uncomfortable turn.",
+  "ctas": [
+    {
+      "label": "Check the official web address",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "safety-verdict",
+      "title": "Judge the request",
+      "body": "Set boundaries before you start chatting. This is an independent site run by its owner.",
+      "items": [
+        {
+          "title": "Details that add up",
+          "body": "A school mascot, bus stop and shift ending time might seem harmless separately. Together they can make you easier to find. Keep personal information that locates you out of the conversation."
+        },
+        {
+          "title": "Promises are not proof",
+          "body": "A match might claim you have a mutual friend or live nearby. A familiar name or location is not enough to establish who is typing, and you need not confirm either detail."
+        },
+        {
+          "title": "A normal boundary",
+          "body": "For a question like ‘Where do you work?’, ‘I keep that private’ is a complete answer. Someone who repeatedly asks after you decline is giving you a reason to stop."
+        },
+        {
+          "title": "Early permission",
+          "body": "A pleasant first exchange does not commit you to a second one. If you are unsure what a favor would involve, pause instead of agreeing and trying to sort out the details afterward."
+        }
+      ]
+    },
+    {
+      "id": "official-address-limits",
+      "title": "What Jumpa controls",
+      "body": "[Jumpa’s service overview](https://jumpa.chat/) (December 30, 2026) describes adults-only registration, profile visibility and rules for random chat. Those protections address different risks.",
+      "items": [
+        {
+          "title": "Age rules",
+          "body": "Jumpa asks for a date of birth at registration. An age requirement is a rule for using the service; it is not a reason to accept a stranger’s account of who they are."
+        },
+        {
+          "title": "Random match visibility",
+          "body": "Jumpa says the other person initially sees your age and gender. Your display name, username and photo are not shown to them in that initial random chat."
+        },
+        {
+          "title": "Friend requests",
+          "body": "The service says your profile becomes visible when you both agree to become friends. Consider what your profile photo and display name reveal before you accept, particularly if you reuse them elsewhere."
+        },
+        {
+          "title": "Limits of privacy",
+          "body": "The overview does not establish whether Jumpa uses end-to-end encryption, which is designed to make messages readable only by the participants’ devices. Do not infer it from limited profile visibility."
+        },
+        {
+          "title": "Copies outside chat",
+          "body": "Even a message intended for one recipient can be copied by that recipient. Think about how a message would read if forwarded without the surrounding conversation, particularly if it describes someone else."
+        }
+      ]
+    },
+    {
+      "id": "verification-code-requests",
+      "title": "Keep verification codes private",
+      "body": "A verification code proves something to the service that issued it. Treat a request to send one to another person as a reason to pause, even if they call it a routine check.",
+      "steps": [
+        {
+          "title": "Identify the action",
+          "body": "Read the message that delivered the code. It may say it is for signing in, resetting a password or confirming a payment. That purpose matters more than whatever explanation appears in the chat. If you did not start the action, do not try to complete it on the stranger’s behalf."
+        },
+        {
+          "title": "Recognize the handoff",
+          "body": "Suppose a match says, ‘I sent you a number so I know you’re real.’ Then a text arrives naming an account provider. The match’s timing does not make the text a safety check for your conversation. They could be waiting for the code to approve a request elsewhere."
+        },
+        {
+          "title": "Keep the code at its source",
+          "body": "If you deliberately started a sign-in, enter the code only in that sign-in flow. Do not paste it into a chat, read it aloud on a call, or share a screenshot of the notification. A cropped image can still expose the digits you meant to hide."
+        },
+        {
+          "title": "Handle an unexpected prompt",
+          "body": "If the request comes as a sign-in approval on your phone rather than a code, decline it unless you initiated the sign-in. For repeated prompts, open the provider’s app independently and review recent activity. Do not use an address supplied by the person asking you to approve it."
+        }
+      ]
+    },
+    {
+      "id": "unfamiliar-links",
+      "title": "Check unfamiliar invitations",
+      "body": "Jumpa describes random chat as text-only and says it rejects links and domain names there. Someone can still ask you to find a page or join a group chat by describing where to go.",
+      "steps": [
+        {
+          "title": "Look at the stated purpose",
+          "body": "A stranger may offer a photo, a private room or a game invite. If a conversation suddenly depends on you opening an unfamiliar link, ask yourself whether the destination serves any purpose you actually want. You owe no one a test visit just to keep talking."
+        },
+        {
+          "title": "Separate the name from the address",
+          "body": "A preview card can display a familiar service name without showing where you will land. Treat a shortened address as an unknown destination. A lock icon or an encrypted connection alone does not tell you who runs the page or whether its request is legitimate."
+        },
+        {
+          "title": "Use your own route",
+          "body": "If the invitation names a service you already use, find the group through that service’s own app or directory if possible. If you cannot find it independently or establish that it is the intended group, let the invitation pass rather than trying variations suggested in chat."
+        },
+        {
+          "title": "Stop at unexpected requests",
+          "body": "An invitation supposedly meant to show an image should not need a browser extension, a payment or access to your contacts. If a page surprises you with a request like that, close it. Do not grant permissions just to see what appears on the next screen."
+        }
+      ]
+    },
+    {
+      "id": "already-shared",
+      "title": "Act on what you shared",
+      "body": "Start with the thing you exposed. The next step is different for a password, an approved sign-in, a payment or information someone can use to contact you.",
+      "steps": [
+        {
+          "title": "Secure affected accounts",
+          "body": "Open the affected provider directly. If you shared a password, replace it there and anywhere else you reused it. In security settings, sign out unknown sessions. If you shared a code or approved an unexpected prompt, also check for changes to recovery details you did not make."
+        },
+        {
+          "title": "Contact the payment provider",
+          "body": "If you entered payment details on a suspicious page or transferred money, use your bank’s app or the number on your card to reach it. Describe exactly what you did and ask what can be stopped or disputed. Keep transaction references handy for that conversation."
+        },
+        {
+          "title": "Reduce further contact",
+          "body": "If you gave away a phone number or a social profile, review who can find the account and who can message it. Warn close contacts if someone appears to be impersonating you. Changing visibility can reduce exposure, but it cannot recall information the other person already saved."
+        },
+        {
+          "title": "Review permissions",
+          "body": "If you allowed notifications or camera access on a questionable page, remove that site’s permission in your browser. If you installed software, get help from your device vendor or a trusted technician rather than following cleanup directions from the stranger."
+        }
+      ]
+    },
+    {
+      "id": "leave-block-report",
+      "title": "Leave, block and report",
+      "body": "Jumpa says you can end a chat and that block and report controls are available in each conversation. Use the controls that fit what happened, without debating your decision with the other person.",
+      "steps": [
+        {
+          "title": "End the exchange",
+          "body": "If the conversation turns hostile, you do not need to wait for another message to decide. Leave as soon as you are ready. If the person can reach you on another service, use that service’s blocking options too instead of replying on a second channel."
+        },
+        {
+          "title": "Capture only what is needed",
+          "body": "If it is safe to do so, note the approximate time and what the person asked for. Keep that record private. Do not forward someone else’s sensitive images or include an account secret in the material you collect for a report."
+        },
+        {
+          "title": "Describe the behavior",
+          "body": "For example, write ‘They threatened to post my photo unless I paid’ rather than ‘This person is suspicious.’ A factual account gives moderation something specific to review. Use the destination service’s own reporting process for conduct that happened there."
+        },
+        {
+          "title": "Get outside help if needed",
+          "body": "If a threat seems immediate or you think someone may come to your location, do not wait for an in-app response. Move somewhere safer if you can and contact local emergency services. Ask someone you trust to stay with you or help you make the call."
+        }
+      ]
+    },
+    {
+      "id": "check-official-address",
+      "title": "Read the browser address",
+      "body": "Read the address where the browser shows it, not where a page or search result prints it. On a phone, tap the address bar to reveal text the browser has shortened.",
+      "steps": [
+        {
+          "title": "Compare the full host",
+          "body": "The chat host is app.jumpa.chat. Compare it with the whole host in the address bar; the host is the part after the connection prefix and before the next slash, if there is one. Seeing those letters somewhere in a longer address is not a match."
+        },
+        {
+          "title": "Separate the guide from the service",
+          "body": "This site’s address has no dots between the words in its name. If a page you opened to read the guide asks you for your account credentials, close it. Once you have the right destination, save it as a bookmark so you can start from that address next time."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can someone find my location if I answer a chat message?",
+      "answer": "A text reply does not by itself show a street address to the recipient. Location clues often come from the content of a message, such as a photo caption, a local event or a landmark you mention."
+    },
+    {
+      "question": "Does deleting a message mean a report cannot be reviewed?",
+      "answer": "Not necessarily. Jumpa says its automatic deletion rule for random chat makes an exception for messages under review after a report. That does not mean the service can recover any given message."
+    },
+    {
+      "question": "Should I meet someone from a random chat in person?",
+      "answer": "An in-person meeting involves risks a chat cannot resolve. If you choose to meet, pick a public place, arrange your own transport and tell someone you trust your plan. Keep the option to leave on your own."
+    },
+    {
+      "question": "Where can I point out an error in this guide?",
+      "answer": "Use the [contact form](/contact/) and include the heading and the statement you think needs correcting. Leave out private conversations and account details."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Is Jumpa Chat Safe? A Safety Guide",
+        "mainEntityOfPage": "https://appjumpachat.com/is-jumpa-chat-safe/",
+        "author": {
+          "@type": "Organization",
+          "name": "App Jumpa Chat"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "App Jumpa Chat"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "App Jumpa Chat",
+            "item": "https://appjumpachat.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Safety guide",
+            "item": "https://appjumpachat.com/is-jumpa-chat-safe/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can someone find my location if I answer a chat message?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A text reply does not by itself show a street address to the recipient. Location clues often come from the content of a message, such as a photo caption, a local event or a landmark you mention."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does deleting a message mean a report cannot be reviewed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Jumpa says its automatic deletion rule for random chat makes an exception for messages under review after a report. That does not mean the service can recover any given message."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I meet someone from a random chat in person?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An in-person meeting involves risks a chat cannot resolve. If you choose to meet, pick a public place, arrange your own transport and tell someone you trust your plan. Keep the option to leave on your own."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I point out an error in this guide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the contact form and include the heading and the statement you think needs correcting. Leave out private conversations and account details."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

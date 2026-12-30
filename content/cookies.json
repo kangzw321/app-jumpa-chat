@@ -1,85 +1,29 @@
 {
-  "title": "App Jumpa Chat Cookie Notice",
-  "description": "How App Jumpa Chat uses cookies and browser storage for site operation and visit statistics, plus steps to clear or block them in your browser.",
-  "h1": "Cookie Notice",
-  "heroText": "App Jumpa Chat uses limited browser storage and analytics technologies to run pages reliably and understand aggregate visits. It does not use advertising trackers on these guide pages.",
+  "title": "App Jumpa Chat: Cookie Policy",
+  "description": "Find out how to inspect, clear, or block browser storage for App Jumpa Chat and handle settings for other sites separately.",
+  "h1": "Cookie Policy",
+  "heroText": "This is an independent site run by its owner. This policy explains how to manage browser storage for this guide.",
   "ctas": [],
   "sections": [
     {
-      "id": "what-storage-means",
-      "title": "Cookies and local storage",
-      "body": "A cookie is a small text file a website asks your browser to store. Local storage works in a similar way on your device but is read only when site code accesses it.",
-      "items": [
-        {
-          "title": "First-party storage",
-          "body": "Storage set by the domain you are visiting belongs to that site’s origin. It does not give one website automatic access to another site’s cookies."
-        },
-        {
-          "title": "No account tracking here",
-          "body": "This guide has no member accounts or sign-in session. Its storage is used for site function, preference handling and visit measurement rather than identifying a Jumpa profile."
-        }
-      ]
+      "id": "browser-settings",
+      "title": "Browser settings",
+      "body": "Open the site settings in your browser to see or clear stored data for this domain. Set a site-specific rule if you want to block future cookies from this site without changing settings everywhere."
     },
     {
-      "id": "storage-categories",
-      "title": "What we use it for",
-      "body": "Different storage types perform different jobs. Some support basic delivery, while analytics entries help distinguish repeat visits from new ones during measurement.",
-      "items": [
-        {
-          "title": "Essential operation",
-          "body": "Limited technical storage supports normal page delivery and remembers a privacy or interface choice where the site offers one."
-        },
-        {
-          "title": "Aggregate visit measurement",
-          "body": "Analytics storage helps estimate returning visits, page popularity and general device patterns. The resulting reports guide page fixes and content priorities."
-        },
-        {
-          "title": "Outside destinations",
-          "body": "Opening Jumpa or Google starts a separate browser relationship with that destination. Their sign-in and service cookies are governed by their own notices, not this one."
-        }
-      ]
+      "id": "other-domains",
+      "title": "After you leave",
+      "body": "Settings for this domain do not carry over to Jumpa. Manage storage for the chat service under its own domain in your browser."
     },
     {
-      "id": "manage-cookies",
-      "title": "Manage or clear storage",
-      "body": "Your browser lets you inspect, block and delete cookies and site data. The exact menu names vary by browser and version.",
-      "steps": [
-        {
-          "title": "Open privacy settings",
-          "body": "Open your browser’s settings and look for privacy, site settings, cookies or stored data."
-        },
-        {
-          "title": "Choose this guide’s data",
-          "body": "To remove only App Jumpa Chat’s saved data, use site-specific controls and select this guide’s domain rather than clearing data for sites you still want to stay signed in to."
-        },
-        {
-          "title": "Block or clear and check",
-          "body": "Block non-essential cookies if your browser offers that choice, or clear stored data for the site. Reload the page; the guide remains readable, though measurements may treat the visit as new."
-        }
-      ]
-    },
-    {
-      "id": "questions-about-tracking",
-      "title": "Questions and policy links",
-      "body": "If a stored item on this domain behaves unexpectedly, note its name and your browser version before clearing it. You can then send those details through our [contact form](/contact/). Our [privacy notice](/privacy/) explains how personal data is handled more broadly."
+      "id": "cookie-questions",
+      "title": "Questions about storage",
+      "body": "If you want to ask about an entry you see for this site, [write through the contact form](/contact/) and include the entry’s name, not its stored value."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "App Jumpa Chat Cookie Notice",
-    "description": "How App Jumpa Chat uses cookies and browser storage for site operation and visit statistics.",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://site.example/cookies/"
-    },
-    "author": {
-      "@type": "Organization",
-      "name": "App Jumpa Chat"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "App Jumpa Chat"
-    }
+    "@type": "WebPage",
+    "url": "https://appjumpachat.com/cookies/"
   }
 }
