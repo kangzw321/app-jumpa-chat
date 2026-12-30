@@ -1,0 +1,152 @@
+{
+  "title": "App Jumpa Chat Login Guide: Google and Profile Visibility",
+  "description": "This App Jumpa Chat login guide explains the Google account step, which details Jumpa requests, and what a random match can see.",
+  "h1": "App Jumpa Chat Login Guide",
+  "heroText": "Use this free App Jumpa Chat login guide to see what Jumpa asks for before a chat and which details a match can see.",
+  "ctas": [
+    {
+      "label": "Find the official address",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "sign-in-steps",
+      "title": "Sign in with Google",
+      "body": "Jumpa describes the sign-in process on its [official homepage](https://jumpa.chat/) (read 2026-12-28). Use the following steps to tell the account prompt apart from the profile form.",
+      "steps": [
+        {
+          "title": "Open the chat site",
+          "body": "Check the hostname in the address bar before proceeding. The chat service is at app.jumpa.chat; the guide you are reading is on a different domain."
+        },
+        {
+          "title": "Choose your account",
+          "body": "Select the Google account you want to use. If you share a device or have several accounts, check which account is selected before continuing."
+        },
+        {
+          "title": "Complete your profile",
+          "body": "Jumpa asks for a display name, date of birth, and gender. The service is for people 18 or older. For your display name, avoid details such as a phone number or workplace."
+        }
+      ]
+    },
+    {
+      "id": "visibility",
+      "title": "Who sees your profile",
+      "body": "The two stages below describe what Jumpa displays to the other person. Anything you type into a message is separate from those profile settings.",
+      "table": {
+        "caption": "Profile visibility on Jumpa",
+        "columns": [
+          "Stage",
+          "What the other person can see"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Random match",
+              "Age and gender only; display name, username, and photo are hidden."
+            ],
+            "recordKey": "random-match-visibility",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://jumpa.chat/"
+          },
+          {
+            "cells": [
+              "Mutual friendship",
+              "Your profile becomes visible after both people agree to be friends."
+            ],
+            "recordKey": "friend-profile-visibility",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://jumpa.chat/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-28"
+      }
+    },
+    {
+      "id": "example",
+      "title": "Before accepting a request",
+      "body": "Suppose your photo shows a badge with your workplace on it. Check whether you would be comfortable with your match seeing that detail before accepting their friend request."
+    },
+    {
+      "id": "independence",
+      "title": "About this guide",
+      "body": "App Jumpa Chat is an independent site run by its owner and is not affiliated with Jumpa. [Report a correction](/contact/) if the instructions no longer match what you see."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need a separate password for Jumpa?",
+      "answer": "No. Jumpa says Google sign-in replaces the need to create a separate password for its service."
+    },
+    {
+      "question": "Does Jumpa post to my Google account?",
+      "answer": "Jumpa says it does not post anything to your Google account."
+    },
+    {
+      "question": "Can I send a link in my first chat?",
+      "answer": "No. Jumpa says it blocks messages containing links or domain names in random chats, including disguised versions."
+    },
+    {
+      "question": "What if someone makes me uncomfortable?",
+      "answer": "Jumpa says you can end the conversation at any time and use the report or block controls in the chat."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "App Jumpa Chat Login Guide",
+        "url": "https://appjumpachat.com/login/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "App Jumpa Chat"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need a separate password for Jumpa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Jumpa says Google sign-in replaces the need to create a separate password for its service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Jumpa post to my Google account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jumpa says it does not post anything to your Google account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I send a link in my first chat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Jumpa says it blocks messages containing links or domain names in random chats, including disguised versions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if someone makes me uncomfortable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jumpa says you can end the conversation at any time and use the report or block controls in the chat."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
