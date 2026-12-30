@@ -582,7 +582,14 @@
     }
   ],
   "footerNote": "App Jumpa Chat is an independent guide and is not affiliated with, sponsored or endorsed by Jumpa. No passwords, Google tokens or payment details are requested here.",
+  "attribution": false,
   "analyticsTags": {
-    "ga4": "G-NGKH2MVE0K"
+    "ga4": "G-NGKH2MVE0K",
+    "clarity": "100jn0jw1m5",
+    "gtm": "GTM-PHWSX98P",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "appjumpachat.com"
+    }
   }
 }
