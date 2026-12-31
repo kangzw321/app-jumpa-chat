@@ -1,29 +1,25 @@
 {
-  "title": "App Jumpa Chat: Cookie Policy",
-  "description": "Find out how to inspect, clear, or block browser storage for App Jumpa Chat and handle settings for other sites separately.",
+  "title": "Cookie Policy — App Jumpa Chat",
+  "description": "Cookie Policy for App Jumpa Chat: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "This is an independent site run by its owner. This policy explains how to manage browser storage for this guide.",
+  "heroText": "This page states the cookie policy for App Jumpa Chat. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "browser-settings",
-      "title": "Browser settings",
-      "body": "Open the site settings in your browser to see or clear stored data for this domain. Set a site-specific rule if you want to block future cookies from this site without changing settings everywhere."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "other-domains",
-      "title": "After you leave",
-      "body": "Settings for this domain do not carry over to Jumpa. Manage storage for the chat service under its own domain in your browser."
-    },
-    {
-      "id": "cookie-questions",
-      "title": "Questions about storage",
-      "body": "If you want to ask about an entry you see for this site, [write through the contact form](/contact/) and include the entry’s name, not its stored value."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://appjumpachat.com/cookies/"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-30"
   }
 }

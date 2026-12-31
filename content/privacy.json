@@ -1,29 +1,45 @@
 {
-  "title": "App Jumpa Chat: Privacy Policy",
-  "description": "See how App Jumpa Chat handles messages sent through the contact form and where to look for privacy information about external services.",
+  "title": "Privacy Policy — App Jumpa Chat",
+  "description": "Privacy Policy for App Jumpa Chat: data practices, commitments, and how to reach the operator.",
   "h1": "Privacy Policy",
-  "heroText": "This is an independent site run by its owner. This policy covers information shared with this guide, not information you share while using Jumpa.",
+  "heroText": "This page states the privacy policy for App Jumpa Chat. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "contact-data",
-      "title": "Messages you send",
-      "body": "The contact form stores your message and any reply details you provide so the owner can review and respond. Do not include a password, verification code, phone number, or private chat transcript."
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "When you use the [contact form](/contact/), the guide stores your message and any reply email you provide so the owner can review and respond. To limit spam, the site counts submissions using a temporary key derived from the network address. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "privacy-requests",
-      "title": "Requests about your information",
-      "body": "Use the [site contact form](/contact/) to ask about or request deletion of information you sent. Give the approximate date and subject so the owner can find the message."
+      "id": "processors",
+      "title": "Processors",
+      "body": "The site owner uses Cloudflare to serve this guide and store contact messages and activity counts. Google sign-in and chats take place outside this site. Information you enter on Jumpa is subject to its own privacy policy."
     },
     {
-      "id": "external-services",
-      "title": "External services",
-      "body": "If you follow a link to another service, its privacy policy applies there. For browser settings on this guide, see the [cookie policy](/cookies/)."
+      "id": "retention",
+      "title": "Retention",
+      "body": "Contact messages and activity counts have no automatic deletion date. The form checks hourly and daily submission limits and clears expired counters when it receives new submissions."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the [contact form](/contact/); the operator responds within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "This guide does not accept file uploads. Do not put private chats, passwords or verification codes in your message."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://appjumpachat.com/privacy/"
+    "name": "Privacy Policy",
+    "dateModified": "2026-12-30"
   }
 }

@@ -9,7 +9,7 @@ export default function CookiesPage({ config, content }: NativePageProps) {
   return <><SiteHeader config={config} /><main id="main" className="site-main legal-page cookies-page ss-container">
     <header className="page-intro"><h1>{content.h1}</h1><CopyLines text={content.heroText} /></header>
     <div className="cookie-sheet">{content.sections.map((section, index) => {
-      return <Section key={section.id} id={section.id} title={section.title}><SectionCopy section={section} checked={strings.checkedOn}/>{index === content.sections.length - 1 ? <a className="text-link legal-return" href="/#official-access">{strings.backToGuide}</a> : null}</Section>;
+      return <Section key={section.id} id={section.id} title={section.title}><SectionCopy section={section} checked={strings.checkedOn}/>{index === content.sections.length - 1 ? <a className="text-link legal-return" href="/#official-address">{strings.backToGuide}</a> : null}</Section>;
     })}</div>
   </main><SiteFooter config={config} /></>;
 }

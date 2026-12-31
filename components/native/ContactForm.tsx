@@ -1,32 +1,39 @@
-"use client";
-import { useState, type FormEvent } from 'react';
-import type { UIStrings } from '@/lib/ui-strings';
+'use client';
+import { useState } from 'react';
+import { uiStringsFor } from '@/lib/ui-strings';
 
-export default function ContactForm({ strings }: { strings: UIStrings }) {
-  const [pending, setPending] = useState(false);
-  const [status, setStatus] = useState('');
-  async function submit(event: FormEvent<HTMLFormElement>) {
+type Status = 'idle'|'sending'|'success'|'error';
+
+export function ContactForm() {
+  const s = uiStringsFor('en').contact;
+  const [status,setStatus] = useState<Status>('idle');
+  const [message,setMessage] = useState('');
+
+  async function submit(event:React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (pending) return;
     const form = event.currentTarget;
+    if(!form.reportValidity()) return;
+    setStatus('sending');
+    setMessage('');
     const data = new FormData(form);
-    const message = String(data.get('message') || '').trim();
-    const email = String(data.get('email') || '').trim();
-    if (!message) { setStatus(strings.empty); form.querySelector('textarea')?.focus(); return; }
-    setPending(true);
-    setStatus(strings.sending);
     try {
-      const response = await fetch('/api/_site/contact', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({message,email}) });
-      const result = await response.json();
-      if (response.ok && result.ok === true) { form.reset(); setStatus(strings.sent); }
-      else setStatus(response.status === 429 ? strings.limited : response.status === 413 ? strings.large : result.error === 'invalid_email' ? strings.invalidEmail : strings.failed);
-    } catch { setStatus(strings.failed); }
-    finally { setPending(false); }
+      const response = await fetch('/api/_site/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:data.get('email'),message:data.get('message'),website:data.get('website')})});
+      const result = await response.json().catch(()=>({})) as {ok?:boolean;error?:string};
+      if(!response.ok || !result.ok) throw new Error(result.error || 'contact_failed');
+      setStatus('success');
+      setMessage(s.success);
+      form.reset();
+    } catch {
+      setStatus('error');
+      setMessage(s.error);
+    }
   }
-  return <form className="contact-form" data-shipsite-contact onSubmit={submit} method="post" action="/api/_site/contact" noValidate>
-    <label>{strings.message}<textarea name="message" rows={5} maxLength={5000} required readOnly={pending} /></label>
-    <label>{strings.email}<input type="email" name="email" maxLength={320} autoComplete="email" readOnly={pending} /></label>
-    <button type="submit" aria-busy={pending} disabled={pending}>{pending ? strings.sending : strings.send}</button>
-    <p data-shipsite-status role="status" aria-live="polite">{status}</p>
+
+  return <form className="contact-form" data-shipsite-contact onSubmit={submit}>
+    <div className="contact-field"><label htmlFor="contact-email">{s.email}</label><input id="contact-email" type="email" name="email" autoComplete="email" required maxLength={320} disabled={status==='sending'} aria-describedby={status==='error'?'contact-status':undefined}/></div>
+    <div className="contact-field"><label htmlFor="contact-message">{s.message}</label><textarea id="contact-message" name="message" rows={6} required minLength={2} maxLength={5000} disabled={status==='sending'} aria-describedby={status==='error'?'contact-status':undefined}/></div>
+    <div className="contact-honeypot" aria-hidden="true"><label htmlFor="contact-website">Website</label><input id="contact-website" name="website" type="text" tabIndex={-1} autoComplete="off"/></div>
+    <button className="ss-primary contact-submit" type="submit" disabled={status==='sending'} aria-busy={status==='sending'}>{status==='sending'?s.sending:s.submit}</button>
+    <p id="contact-status" className="form-status" data-shipsite-status role="status" aria-live="polite" data-state={status}>{message}</p>
   </form>;
 }

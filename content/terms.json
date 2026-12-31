@@ -1,29 +1,60 @@
 {
-  "title": "App Jumpa Chat: Terms of Use",
-  "description": "Read the terms for using the free App Jumpa Chat guide and see which rules apply when you leave for Jumpa.",
-  "h1": "Terms of Use",
-  "heroText": "This is an independent site run by its owner. The guide is free to read and is not affiliated with, sponsored by, or endorsed by Jumpa.",
+  "title": "Terms of Service — App Jumpa Chat",
+  "description": "Terms of Service for App Jumpa Chat: data practices, commitments, and how to reach the operator.",
+  "h1": "Terms of Service",
+  "heroText": "This page states the terms of service for App Jumpa Chat. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "using-the-guide",
-      "title": "Using the guide",
-      "body": "The [official web address guide](/) helps you identify the destination, but a listed address is not a guarantee about who you will meet or how they will behave."
+      "id": "acceptable-use",
+      "title": "Acceptable Use",
+      "body": "Use this guide lawfully and respectfully. Do not try to disrupt, overload or get around how the site works, scrape it at volume with automated tools, or use its contact form to send unlawful or abusive material. Use that breaks these rules may be blocked."
     },
     {
-      "id": "jumpa-rules",
-      "title": "Jumpa’s own rules",
-      "body": "Jumpa sets the rules for its chat service. Its [official site](https://jumpa.chat/) says that chat is for adults only (18 or older)."
+      "id": "warranty-boundary",
+      "title": "Warranty Boundary",
+      "body": "The guide is provided “as is”, without warranties of any kind, express or implied, including accuracy, fitness for a particular purpose, or uninterrupted availability. Addresses, safety boundaries and service features can change; verify the destination and its own current terms before relying on this guide for anything important."
     },
     {
-      "id": "acceptable-contact",
-      "title": "Using the contact form",
-      "body": "Do not use the [contact form](/contact/) to send threats, spam, or someone else’s private chat messages."
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the extent the law allows, the operator is not liable for indirect, incidental or consequential loss arising from using or being unable to use this guide, or from decisions made on another service. Your use of Jumpa is governed by Jumpa’s own terms and policies."
+    },
+    {
+      "id": "termination",
+      "title": "Termination",
+      "body": "You can stop using the guide at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any part of it. No account, subscription or paid period is involved."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "terms",
+      "title": "Terms",
+      "body": "By using App Jumpa Chat you agree to these terms. If you do not agree, please stop using the site. The site is free to use and needs no account; you can stop using it at any time without telling anyone."
+    },
+    {
+      "id": "your-content",
+      "title": "Your Content",
+      "body": "Messages and reply details you send through the contact form remain yours. You give the operator permission to store and use them to review, respond to and manage your request. Do not send passwords, sign-in codes or other sensitive credentials."
+    },
+    {
+      "id": "intellectual-property",
+      "title": "Intellectual Property",
+      "body": "The site's text, design, code and original images belong to the operator of App Jumpa Chat or its licensors. You may quote short passages with a link to this guide; you may not copy or resell the site itself without permission. Jumpa and other trademarks belong to their respective owners."
+    },
+    {
+      "id": "changes-to-these-terms",
+      "title": "Changes To These Terms",
+      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://appjumpachat.com/terms/"
+    "name": "Terms of Service",
+    "dateModified": "2026-12-30"
   }
 }

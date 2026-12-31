@@ -19,7 +19,7 @@ export function SiteHeader({ config }: { config: SiteConfig; currentPath?: strin
   ));
   return (
     <>
-      <a className="skip-link" href="#main">{strings.skipToContent}</a>
+      <a className="ss-skip skip-link" href="#main">{strings.skipToContent}</a>
       <Header
         brand={<Brand name={config.brandName} logo={config.brandLogo} href="/" />}
         links={links}
