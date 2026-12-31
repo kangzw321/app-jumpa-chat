@@ -1,0 +1,127 @@
+{
+  "title": "Jumpa Chat Safety and Privacy: Reports, Blocks, Data",
+  "description": "What others see in a Jumpa random chat, how report and block work, what Jumpa stores, and how to delete an account. Independent guide.",
+  "h1": "Jumpa Chat Safety and Privacy: What Others See, Reports, and Blocks",
+  "heroText": "Jumpa is a browser chat service where you are paired with someone new. Before you use it, it helps to know what the other person can see, what Jumpa says it stores, and which tools Jumpa says are inside a chat. This page is an independent guide. It summarizes Jumpa's own pages. It is not Jumpa.",
+  "ctas": [
+    {
+      "label": "Go to the official Jumpa site",
+      "href": "https://app.jumpa.chat/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-can-use-jumpa",
+      "title": "Who can use Jumpa",
+      "body": "Jumpa states that the service is only for people aged 18 or over. It asks for a date of birth at sign-up, and for agreement to the terms of service. Its terms say an account with a false age is closed.\n\nIf you are under 18, do not use the service.",
+      "rawMarkdown": "Jumpa states that the service is only for people aged 18 or over. It asks for a date of birth at sign-up, and for agreement to the terms of service. Its terms say an account with a false age is closed.\n\nIf you are under 18, do not use the service."
+    },
+    {
+      "id": "what-a-random-chat-shows",
+      "title": "What a random chat shows",
+      "body": "Jumpa says a random chat is anonymous to the other person in a limited way.\n\nIn a random chat, the other person sees only your gender and your age. Your display name, username, and profile photo are not shown. You do not see those details from the other person either.\n\nJumpa also says the other person cannot see your Google account. Your Google account is used to sign in. Your name and email are not shown to the other person in a random chat.\n\nAnonymous to the other person does not mean Jumpa has no record. Jumpa's anonymous-chat page says Jumpa still keeps your account so that reports can be handled.",
+      "rawMarkdown": "Jumpa says a random chat is anonymous to the other person in a limited way.\n\nIn a random chat, the other person sees only your gender and your age. Your display name, username, and profile photo are not shown. You do not see those details from the other person either.\n\nJumpa also says the other person cannot see your Google account. Your Google account is used to sign in. Your name and email are not shown to the other person in a random chat.\n\nAnonymous to the other person does not mean Jumpa has no record. Jumpa's anonymous-chat page says Jumpa still keeps your account so that reports can be handled."
+    },
+    {
+      "id": "when-a-profile-becomes-visible",
+      "title": "When a profile becomes visible",
+      "body": "Jumpa says identities are revealed only if you tap Add friend and the other person accepts while the chat is still running. After that, you can see each other's profiles, and the chat moves to the friends list.\n\nJumpa's privacy policy says that after you become friends, the other person can see your display name, username, bio, gender, and age, but not your date of birth. The earlier chat history is carried over.\n\nYou do not have to add someone as a friend. If the conversation is not a good fit, Jumpa says you can end the chat and search again.",
+      "rawMarkdown": "Jumpa says identities are revealed only if you tap Add friend and the other person accepts while the chat is still running. After that, you can see each other's profiles, and the chat moves to the friends list.\n\nJumpa's privacy policy says that after you become friends, the other person can see your display name, username, bio, gender, and age, but not your date of birth. The earlier chat history is carried over.\n\nYou do not have to add someone as a friend. If the conversation is not a good fit, Jumpa says you can end the chat and search again."
+    },
+    {
+      "id": "rules-inside-a-random-chat",
+      "title": "Rules inside a random chat",
+      "body": "Jumpa's anonymous-chat page lists these rules:\n\n- Text and emoji only. Images, files, and links cannot be sent in random chats.\n- Messages containing links or domain names, including disguised ones, are rejected before they send.\n- Banned words are filtered, and violations count as points that can lead to account restrictions.\n- You can end the chat, report, or block at any time.\n\nJumpa's terms also prohibit harassment, insults, threats, hate speech, spam, ads, asking for money or gifts, fraud, pretending to be someone else, and sharing another person's personal data without permission. They prohibit sexual content. They prohibit anything that involves or targets children.\n\nThose rules are Jumpa's. Breaking them can lead to a rejected message, a warning, or a temporary or permanent block, according to the terms.",
+      "rawMarkdown": "Jumpa's anonymous-chat page lists these rules:\n\n- Text and emoji only. Images, files, and links cannot be sent in random chats.\n- Messages containing links or domain names, including disguised ones, are rejected before they send.\n- Banned words are filtered, and violations count as points that can lead to account restrictions.\n- You can end the chat, report, or block at any time.\n\nJumpa's terms also prohibit harassment, insults, threats, hate speech, spam, ads, asking for money or gifts, fraud, pretending to be someone else, and sharing another person's personal data without permission. They prohibit sexual content. They prohibit anything that involves or targets children.\n\nThose rules are Jumpa's. Breaking them can lead to a rejected message, a warning, or a temporary or permanent block, according to the terms."
+    },
+    {
+      "id": "report-and-block",
+      "title": "Report and block",
+      "body": "Jumpa says report and block buttons are inside every chat. If someone bothers you, Jumpa says to end the chat, then report or block that person from inside the chat. Reports are reviewed by the moderation team.\n\nJumpa's app text says the moderation team reviews a report, and that the person who was reported is not told who reported them. It also says that if you block someone, you will not be paired with that person again. If you were already friends, blocking also removes the friendship.\n\nUse these tools when a conversation makes you uncomfortable. You do not need to explain yourself to the other person first.",
+      "rawMarkdown": "Jumpa says report and block buttons are inside every chat. If someone bothers you, Jumpa says to end the chat, then report or block that person from inside the chat. Reports are reviewed by the moderation team.\n\nJumpa's app text says the moderation team reviews a report, and that the person who was reported is not told who reported them. It also says that if you block someone, you will not be paired with that person again. If you were already friends, blocking also removes the friendship.\n\nUse these tools when a conversation makes you uncomfortable. You do not need to explain yourself to the other person first."
+    },
+    {
+      "id": "what-jumpa-says-it-stores",
+      "title": "What Jumpa says it stores",
+      "body": "Jumpa's privacy policy, dated 30 December 2026 on the page itself, describes the data it keeps. The points below are a short summary, not the full policy.\n\n- For an account, Jumpa stores the email address and the account identifier from Google sign-in. You fill in the display name, username, gender, date of birth, and bio yourself.\n- Jumpa stores random-chat messages and friend-chat messages.\n- Jumpa says it does not sell your data and does not install third-party advertising trackers.\n- Chats are not end-to-end encrypted. Jumpa says it opens them only for moderation, safety, or a legal obligation.\n- Messages are checked automatically. A rejected message is stored in full and can be read by staff. If there is a report, staff read a copy of the messages around that report.\n\nRead the policy itself for the full list: [Jumpa privacy policy](https://app.jumpa.chat/legal/privacy).",
+      "rawMarkdown": "Jumpa's privacy policy, dated 30 December 2026 on the page itself, describes the data it keeps. The points below are a short summary, not the full policy.\n\n- For an account, Jumpa stores the email address and the account identifier from Google sign-in. You fill in the display name, username, gender, date of birth, and bio yourself.\n- Jumpa stores random-chat messages and friend-chat messages.\n- Jumpa says it does not sell your data and does not install third-party advertising trackers.\n- Chats are not end-to-end encrypted. Jumpa says it opens them only for moderation, safety, or a legal obligation.\n- Messages are checked automatically. A rejected message is stored in full and can be read by staff. If there is a report, staff read a copy of the messages around that report.\n\nRead the policy itself for the full list: [Jumpa privacy policy](https://app.jumpa.chat/legal/privacy)."
+    },
+    {
+      "id": "how-long-random-chat-messages-are-kept",
+      "title": "How long random-chat messages are kept",
+      "body": "Jumpa's homepage says random-chat messages are deleted automatically after 7 days, unless they are under review because of a report.\n\nThe privacy policy gives more detail. It says random-chat messages are kept for 7 days after the chat ends, for 30 days if they were reported, and for 90 days if one of the accounts was blocked for a violation. Friend-chat messages are kept while you are friends.\n\nDeletion after a set time is not a reason to share private details. A message can be read, reported, or copied by the other person before it is deleted.",
+      "rawMarkdown": "Jumpa's homepage says random-chat messages are deleted automatically after 7 days, unless they are under review because of a report.\n\nThe privacy policy gives more detail. It says random-chat messages are kept for 7 days after the chat ends, for 30 days if they were reported, and for 90 days if one of the accounts was blocked for a violation. Friend-chat messages are kept while you are friends.\n\nDeletion after a set time is not a reason to share private details. A message can be read, reported, or copied by the other person before it is deleted."
+    },
+    {
+      "id": "what-not-to-share",
+      "title": "What not to share",
+      "body": "Jumpa's anonymous-chat page says to keep yourself safe: do not share personal details such as your address, phone number, or financial information with someone you have just met, however anonymous it feels.\n\nJumpa's terms say you are talking with people you do not know, and that Jumpa does not check their identity. They say not to give personal data, a password, or money. They say to report and block anyone who makes you uncomfortable.\n\nJumpa's page on talking to new people says not to push for personal details, photos, or a move to another app. If someone is uncomfortable, stop.\n\nThis is Jumpa's advice, and it is also ordinary caution. Do not send a password, a sign-in code, or money to someone you met in a chat.",
+      "rawMarkdown": "Jumpa's anonymous-chat page says to keep yourself safe: do not share personal details such as your address, phone number, or financial information with someone you have just met, however anonymous it feels.\n\nJumpa's terms say you are talking with people you do not know, and that Jumpa does not check their identity. They say not to give personal data, a password, or money. They say to report and block anyone who makes you uncomfortable.\n\nJumpa's page on talking to new people says not to push for personal details, photos, or a move to another app. If someone is uncomfortable, stop.\n\nThis is Jumpa's advice, and it is also ordinary caution. Do not send a password, a sign-in code, or money to someone you met in a chat."
+    },
+    {
+      "id": "online-status-and-notifications",
+      "title": "Online status and notifications",
+      "body": "Jumpa's privacy policy says friends can see when you are online. It says you can hide your last-seen time in Settings. It says VIP users can still see a rough estimate, such as \"active today.\"\n\nThe same policy says notifications can show a message preview on the lock screen. Notifications can be turned off in Settings. Jumpa's browser guide says notifications are optional.\n\nIf other people can see your screen, a lock-screen preview can show part of a message. Turning notifications off is one way to avoid that.",
+      "rawMarkdown": "Jumpa's privacy policy says friends can see when you are online. It says you can hide your last-seen time in Settings. It says VIP users can still see a rough estimate, such as \"active today.\"\n\nThe same policy says notifications can show a message preview on the lock screen. Notifications can be turned off in Settings. Jumpa's browser guide says notifications are optional.\n\nIf other people can see your screen, a lock-screen preview can show part of a message. Turning notifications off is one way to avoid that."
+    },
+    {
+      "id": "reopening-a-recent-random-chat",
+      "title": "Reopening a recent random chat",
+      "body": "Jumpa's privacy policy says the other person in a random chat can invite you to reopen a chat that just ended. It says that person sees your gender, age, and your last message in that chat. It says you can turn this off in Settings.\n\nIf you do not want that invitation, check Settings on Jumpa.",
+      "rawMarkdown": "Jumpa's privacy policy says the other person in a random chat can invite you to reopen a chat that just ended. It says that person sees your gender, age, and your last message in that chat. It says you can turn this off in Settings.\n\nIf you do not want that invitation, check Settings on Jumpa."
+    },
+    {
+      "id": "deleting-your-account",
+      "title": "Deleting your account",
+      "body": "Jumpa's privacy policy says you can delete your account from Settings. There is a 30-day period in which you can cancel. After that, profile data is cleared, and friendships, their chats, and your support messages are deleted. Reports, violation history, purchases, and consent records are kept without profile data.\n\nJumpa's FAQ also says to open Settings and choose delete account, and that there is a 30-day period to cancel.\n\nIf the account is blocked, the privacy policy says Jumpa keeps a hashed fingerprint of the Google account while the block lasts, so that the account cannot register again. Do not try to get around that.",
+      "rawMarkdown": "Jumpa's privacy policy says you can delete your account from Settings. There is a 30-day period in which you can cancel. After that, profile data is cleared, and friendships, their chats, and your support messages are deleted. Reports, violation history, purchases, and consent records are kept without profile data.\n\nJumpa's FAQ also says to open Settings and choose delete account, and that there is a 30-day period to cancel.\n\nIf the account is blocked, the privacy policy says Jumpa keeps a hashed fingerprint of the Google account while the block lasts, so that the account cannot register again. Do not try to get around that."
+    },
+    {
+      "id": "asking-jumpa-about-your-data",
+      "title": "Asking Jumpa about your data",
+      "body": "Jumpa's privacy policy says you can ask for access, a copy, a correction, or deletion of your data, withdraw consent, and object, under Indonesia's personal data protection law. It says to send the request through Jumpa Support in the app, or by email from the email address of your account. The support email shown on Jumpa's pages is support [at] jumpa.chat.\n\nThis guide cannot make that request for you.",
+      "rawMarkdown": "Jumpa's privacy policy says you can ask for access, a copy, a correction, or deletion of your data, withdraw consent, and object, under Indonesia's personal data protection law. It says to send the request through Jumpa Support in the app, or by email from the email address of your account. The support email shown on Jumpa's pages is support [at] jumpa.chat.\n\nThis guide cannot make that request for you."
+    },
+    {
+      "id": "a-short-safety-checklist",
+      "title": "A short safety checklist",
+      "body": "1. Open only app.jumpa.chat. See [how to check the official Jumpa website](/jumpa-official-website/).\n2. Sign in with your own Google account. See [how to sign in to Jumpa Chat with Google](/jumpa-chat-login/).\n3. Remember that a random chat shows only gender and age, and that a profile opens only if both people accept a friend request.\n4. Do not share your address, phone number, financial details, passwords, or money.\n5. End, report, or block a chat that makes you uncomfortable.\n6. Do not install an unofficial app to use Jumpa.",
+      "rawMarkdown": "1. Open only app.jumpa.chat. See [how to check the official Jumpa website](/jumpa-official-website/).\n2. Sign in with your own Google account. See [how to sign in to Jumpa Chat with Google](/jumpa-chat-login/).\n3. Remember that a random chat shows only gender and age, and that a profile opens only if both people accept a friend request.\n4. Do not share your address, phone number, financial details, passwords, or money.\n5. End, report, or block a chat that makes you uncomfortable.\n6. Do not install an unofficial app to use Jumpa."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What can the other person see in a Jumpa random chat?",
+      "answer": "Jumpa says the other person sees only your gender and your age. Your display name, username, and profile photo are not shown in a random chat."
+    },
+    {
+      "question": "When does the other person see my profile?",
+      "answer": "Jumpa says profile details are revealed only if you tap Add friend and the other person accepts while the chat is still running."
+    },
+    {
+      "question": "How do I report or block someone on Jumpa?",
+      "answer": "Jumpa says report and block buttons are inside every chat. You can end the chat, then report or block that person from inside the chat. Reports are reviewed by the moderation team."
+    },
+    {
+      "question": "Are Jumpa chats end-to-end encrypted?",
+      "answer": "No. Jumpa's privacy policy says chats are not end-to-end encrypted, and that Jumpa opens them only for moderation, safety, or a legal obligation."
+    },
+    {
+      "question": "How long does Jumpa keep random-chat messages?",
+      "answer": "Jumpa's homepage says random-chat messages are deleted automatically after 7 days, unless they are under review because of a report. The privacy policy adds that reported messages can be kept longer."
+    },
+    {
+      "question": "How do I delete a Jumpa account?",
+      "answer": "Jumpa says to open Settings and choose delete account. There is a 30-day period in which you can cancel."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Jumpa Chat Safety and Privacy: What Others See, Reports, and Blocks",
+    "url": "https://site.example/jumpa-safety-and-privacy/",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31"
+  }
+}

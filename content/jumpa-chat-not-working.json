@@ -1,0 +1,109 @@
+{
+  "title": "Jumpa Chat Not Working? Checks for Opening and Sign-In",
+  "description": "Jumpa Chat not opening or Google sign-in not finishing? Check the address, browser, age step, queue, and notifications. Independent guide.",
+  "h1": "Jumpa Chat Not Working? Checks for Opening and Sign-In",
+  "heroText": "If Jumpa Chat will not open, or Google sign-in does not finish, start with the address and then work through the checks below. This page is an independent guide. It cannot see Jumpa's servers or your account, so it does not claim that Jumpa is up or down at this moment.",
+  "ctas": [
+    {
+      "label": "Go to the official Jumpa site",
+      "href": "https://app.jumpa.chat/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "first-confirm-the-address",
+      "title": "First, confirm the address",
+      "body": "Many \"not working\" problems start with the wrong address.\n\nJumpa publishes two addresses:\n\n- **https://jumpa.chat/** is the official information site. It explains the service, the rules, and browser access.\n- **https://app.jumpa.chat/** is the official web app, where sign-in happens.\n\nA missing letter, a swapped word, or a different ending can open a different site. Compare the address bar with app.jumpa.chat before you sign in. For a slower check of similar-looking addresses, read [how to check the official Jumpa website](/jumpa-official-website/).\n\nIf you typed a search instead of the address, open the result only after you can see the domain. A page title can repeat the word Jumpa without being Jumpa.",
+      "rawMarkdown": "Many \"not working\" problems start with the wrong address.\n\nJumpa publishes two addresses:\n\n- **https://jumpa.chat/** is the official information site. It explains the service, the rules, and browser access.\n- **https://app.jumpa.chat/** is the official web app, where sign-in happens.\n\nA missing letter, a swapped word, or a different ending can open a different site. Compare the address bar with app.jumpa.chat before you sign in. For a slower check of similar-looking addresses, read [how to check the official Jumpa website](/jumpa-official-website/).\n\nIf you typed a search instead of the address, open the result only after you can see the domain. A page title can repeat the word Jumpa without being Jumpa."
+    },
+    {
+      "id": "if-the-page-does-not-open",
+      "title": "If the page does not open",
+      "body": "These checks are general browser steps. They are not a Jumpa troubleshooting manual, because Jumpa's public pages do not publish one.\n\n1. Check your internet connection by opening another ordinary website.\n2. Reload the page once.\n3. Type the address yourself: app.jumpa.chat. Do not rely on an old bookmark if you are not sure where it points.\n4. Try the same address in another browser on the same device, such as Chrome, Safari, or Edge.\n5. If you use a VPN, a private DNS app, or a strict content blocker, try once with that tool turned off, then turn it back on if you prefer. This is general advice, not a Jumpa instruction.\n6. If the page opens on mobile data but not on Wi-Fi, or the other way around, the network may be blocking or slowing the page. Try the other connection.\n\nIf none of these open app.jumpa.chat, wait and try later. This guide cannot confirm an outage.",
+      "rawMarkdown": "These checks are general browser steps. They are not a Jumpa troubleshooting manual, because Jumpa's public pages do not publish one.\n\n1. Check your internet connection by opening another ordinary website.\n2. Reload the page once.\n3. Type the address yourself: app.jumpa.chat. Do not rely on an old bookmark if you are not sure where it points.\n4. Try the same address in another browser on the same device, such as Chrome, Safari, or Edge.\n5. If you use a VPN, a private DNS app, or a strict content blocker, try once with that tool turned off, then turn it back on if you prefer. This is general advice, not a Jumpa instruction.\n6. If the page opens on mobile data but not on Wi-Fi, or the other way around, the network may be blocking or slowing the page. Try the other connection.\n\nIf none of these open app.jumpa.chat, wait and try later. This guide cannot confirm an outage."
+    },
+    {
+      "id": "if-the-page-opens-but-sign-in-does-not-finish",
+      "title": "If the page opens but sign-in does not finish",
+      "body": "Jumpa says sign-in uses a Google account. If you reach Jumpa but do not get signed in, check the following.\n\n1. Make sure the Google screen is the real Google sign-in screen, and that you are still on a flow that started from app.jumpa.chat.\n2. Use the Google account you used before, if you already have a Jumpa account. A different Google account does not open the earlier account.\n3. If a pop-up or a new tab was blocked, allow it for that sign-in and try again. This is general browser advice.\n4. If you closed the Google screen before finishing, start again from app.jumpa.chat.\n5. Do not type your Google password into a page that is not Google, and do not send it to this guide.\n\nFor the normal sign-in order, see [how to sign in to Jumpa Chat with Google](/jumpa-chat-login/).",
+      "rawMarkdown": "Jumpa says sign-in uses a Google account. If you reach Jumpa but do not get signed in, check the following.\n\n1. Make sure the Google screen is the real Google sign-in screen, and that you are still on a flow that started from app.jumpa.chat.\n2. Use the Google account you used before, if you already have a Jumpa account. A different Google account does not open the earlier account.\n3. If a pop-up or a new tab was blocked, allow it for that sign-in and try again. This is general browser advice.\n4. If you closed the Google screen before finishing, start again from app.jumpa.chat.\n5. Do not type your Google password into a page that is not Google, and do not send it to this guide.\n\nFor the normal sign-in order, see [how to sign in to Jumpa Chat with Google](/jumpa-chat-login/)."
+    },
+    {
+      "id": "if-setup-stops-on-age-or-terms",
+      "title": "If setup stops on age or terms",
+      "body": "Jumpa is only for people aged 18 or over. During sign-up, Jumpa asks you to confirm that you are 18 or older and to agree to its terms and privacy policy. It also asks for a date of birth.\n\nIf you are under 18, do not try to continue, and do not enter a different date of birth. Jumpa's terms say an account with a false age is closed.\n\nIf you are 18 or older and the form will not continue, read the message on the screen. Jumpa's setup screen can ask you to read and agree again if the documents were just updated. This guide cannot change that step.",
+      "rawMarkdown": "Jumpa is only for people aged 18 or over. During sign-up, Jumpa asks you to confirm that you are 18 or older and to agree to its terms and privacy policy. It also asks for a date of birth.\n\nIf you are under 18, do not try to continue, and do not enter a different date of birth. Jumpa's terms say an account with a false age is closed.\n\nIf you are 18 or older and the form will not continue, read the message on the screen. Jumpa's setup screen can ask you to read and agree again if the documents were just updated. This guide cannot change that step."
+    },
+    {
+      "id": "if-you-are-signed-in-but-chat-does-not-start",
+      "title": "If you are signed in but chat does not start",
+      "body": "Jumpa says you tap search, and it pairs you with another person who is also searching. Its FAQ says the wait depends on how many people are searching. When it is busy, pairing usually takes seconds. When it is quiet, you stay in the queue until someone matches.\n\nA wait is not the same as a broken page. If nobody is searching at that moment, the queue can take longer.\n\nJumpa also says the first conversation is text only, and that messages containing links or domain names, including disguised ones, are rejected before they send. If a message with a link does not send, that can be the link rule, not a broken chat.",
+      "rawMarkdown": "Jumpa says you tap search, and it pairs you with another person who is also searching. Its FAQ says the wait depends on how many people are searching. When it is busy, pairing usually takes seconds. When it is quiet, you stay in the queue until someone matches.\n\nA wait is not the same as a broken page. If nobody is searching at that moment, the queue can take longer.\n\nJumpa also says the first conversation is text only, and that messages containing links or domain names, including disguised ones, are rejected before they send. If a message with a link does not send, that can be the link rule, not a broken chat."
+    },
+    {
+      "id": "if-you-expected-an-app-from-a-store",
+      "title": "If you expected an app from a store",
+      "body": "Jumpa says it is not currently on the Play Store or the App Store. The web version is the official one. If you cannot find Jumpa in a store, that matches what Jumpa publishes. Open app.jumpa.chat in a browser instead.\n\nJumpa also says to beware of copycat apps that claim to be Jumpa. Do not install an unknown file because a page says it will fix sign-in.",
+      "rawMarkdown": "Jumpa says it is not currently on the Play Store or the App Store. The web version is the official one. If you cannot find Jumpa in a store, that matches what Jumpa publishes. Open app.jumpa.chat in a browser instead.\n\nJumpa also says to beware of copycat apps that claim to be Jumpa. Do not install an unknown file because a page says it will fix sign-in."
+    },
+    {
+      "id": "if-notifications-do-not-appear",
+      "title": "If notifications do not appear",
+      "body": "Notifications are optional. Jumpa says you can turn them on for a match, a message from the person you are chatting with, and a message from a friend, and that they can be turned off at any time.\n\nOn iPhone, Jumpa says web notifications work only after Jumpa is added to the home screen. If you use iPhone and never added the site to the home screen, missing notifications can be that condition, not a failed account.\n\nIf the browser itself has blocked notifications, Jumpa's app text says to allow them in the site settings, using the lock icon in the address bar, and then reload the page.",
+      "rawMarkdown": "Notifications are optional. Jumpa says you can turn them on for a match, a message from the person you are chatting with, and a message from a friend, and that they can be turned off at any time.\n\nOn iPhone, Jumpa says web notifications work only after Jumpa is added to the home screen. If you use iPhone and never added the site to the home screen, missing notifications can be that condition, not a failed account.\n\nIf the browser itself has blocked notifications, Jumpa's app text says to allow them in the site settings, using the lock icon in the address bar, and then reload the page."
+    },
+    {
+      "id": "if-your-account-seems-restricted",
+      "title": "If your account seems restricted",
+      "body": "Jumpa says repeated violations can lead to account restrictions. Its terms say violations can lead to a rejected message, a warning, or a temporary or permanent block. If you think a decision is wrong, Jumpa's terms say to contact Jumpa.\n\nDo not create a new account to avoid a block. Jumpa's terms say not to do that. This guide does not explain ways around a restriction.",
+      "rawMarkdown": "Jumpa says repeated violations can lead to account restrictions. Its terms say violations can lead to a rejected message, a warning, or a temporary or permanent block. If you think a decision is wrong, Jumpa's terms say to contact Jumpa.\n\nDo not create a new account to avoid a block. Jumpa's terms say not to do that. This guide does not explain ways around a restriction."
+    },
+    {
+      "id": "if-you-closed-the-browser-and-think-your-account-is-gone",
+      "title": "If you closed the browser and think your account is gone",
+      "body": "Jumpa says closing the browser does not delete the account. Open app.jumpa.chat again and sign in with the same Google account. Jumpa says you can continue from your friends list.",
+      "rawMarkdown": "Jumpa says closing the browser does not delete the account. Open app.jumpa.chat again and sign in with the same Google account. Jumpa says you can continue from your friends list."
+    },
+    {
+      "id": "who-to-contact",
+      "title": "Who to contact",
+      "body": "This guide cannot reset a Google account, approve a blocked sign-in, or see why Jumpa's page failed on your device.\n\nJumpa's FAQ says that after you sign in, you can open Jumpa Support, and that if you cannot sign in, you can email Jumpa. The address shown on Jumpa's contact page is support [at] jumpa.chat. Jumpa says it replies within 2 working days.\n\nFor a mistake on this guide, use the [contact form](/contact/). Do not send passwords.",
+      "rawMarkdown": "This guide cannot reset a Google account, approve a blocked sign-in, or see why Jumpa's page failed on your device.\n\nJumpa's FAQ says that after you sign in, you can open Jumpa Support, and that if you cannot sign in, you can email Jumpa. The address shown on Jumpa's contact page is support [at] jumpa.chat. Jumpa says it replies within 2 working days.\n\nFor a mistake on this guide, use the [contact form](/contact/). Do not send passwords."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What address should I open if Jumpa Chat is not working?",
+      "answer": "Open https://app.jumpa.chat/ for the web app. The official information site is https://jumpa.chat/. Check the spelling in the address bar before you sign in."
+    },
+    {
+      "question": "Why can I not find Jumpa in the Play Store or App Store?",
+      "answer": "Jumpa says it is not currently on the Play Store or the App Store, and that the web version is the official one. Open it in a browser."
+    },
+    {
+      "question": "Why is my message not sending?",
+      "answer": "Jumpa says random chats are text only, and that messages containing links or domain names, including disguised ones, are rejected before they send. A blocked link is not necessarily a broken page."
+    },
+    {
+      "question": "Why am I waiting to be paired?",
+      "answer": "Jumpa says the wait depends on how many people are searching. When it is quiet, you stay in the queue until someone matches."
+    },
+    {
+      "question": "Did I lose my account because I closed the browser?",
+      "answer": "Jumpa says no. The account is stored on Jumpa. Open the address again and sign in with Google."
+    },
+    {
+      "question": "Can this guide fix my sign-in?",
+      "answer": "No. This guide has no access to Jumpa accounts or Google accounts. If you cannot sign in, contact Jumpa through its own support."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Jumpa Chat Not Working? Checks for Opening and Sign-In",
+    "url": "https://site.example/jumpa-chat-not-working/",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31"
+  }
+}

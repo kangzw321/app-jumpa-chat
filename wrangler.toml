@@ -61,6 +61,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-b3af7152-5d0-app-jumpa-chat.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+# Disabled until a real Google AdSense publisher ID (pub-XXXXXXXXXXXXXXXX) is issued.
+# See docs/ads-txt.md before uncommenting or setting via `wrangler secret put ADSENSE_PUBLISHER_ID --env production`.
+# ADSENSE_PUBLISHER_ID = "pub-XXXXXXXXXXXXXXXX"
 
 [[env.preview.d1_databases]]
 binding = "DB"

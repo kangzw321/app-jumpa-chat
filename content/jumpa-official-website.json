@@ -1,0 +1,93 @@
+{
+  "title": "How to Check the Official Jumpa Website",
+  "description": "How to check the official Jumpa website: compare jumpa.chat and app.jumpa.chat, spot look-alike addresses, and avoid copycat apps.",
+  "h1": "How to Check the Official Jumpa Website",
+  "heroText": "If you searched for Jumpa Chat and want to be sure you open the real service, compare the address in the browser bar with the address Jumpa publishes. This page is an independent guide. It is not the official Jumpa website.",
+  "ctas": [
+    {
+      "label": "Go to the official Jumpa site",
+      "href": "https://app.jumpa.chat/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-two-addresses-jumpa-publishes",
+      "title": "The two addresses Jumpa publishes",
+      "body": "Jumpa's own pages use two addresses, and they do different jobs.\n\n| Address | What Jumpa uses it for |\n| --- | --- |\n| https://jumpa.chat/ | The official information site. It explains how Jumpa works, the age rule, safety tools, and browser access. |\n| https://app.jumpa.chat/ | The official web app. Jumpa says to open this address, sign in with Google, and start chatting. |\n\nThe official homepage links to the web app. The official browser guide says to type app.jumpa.chat, and it repeats that the correct address is app.jumpa.chat.\n\nIf you only want to read the rules, jumpa.chat is the information site. If you want to sign in, the web app is app.jumpa.chat.",
+      "rawMarkdown": "Jumpa's own pages use two addresses, and they do different jobs.\n\n| Address | What Jumpa uses it for |\n| --- | --- |\n| https://jumpa.chat/ | The official information site. It explains how Jumpa works, the age rule, safety tools, and browser access. |\n| https://app.jumpa.chat/ | The official web app. Jumpa says to open this address, sign in with Google, and start chatting. |\n\nThe official homepage links to the web app. The official browser guide says to type app.jumpa.chat, and it repeats that the correct address is app.jumpa.chat.\n\nIf you only want to read the rules, jumpa.chat is the information site. If you want to sign in, the web app is app.jumpa.chat."
+    },
+    {
+      "id": "how-to-read-the-address",
+      "title": "How to read the address",
+      "body": "Read the address in parts.\n\n- **https** means the browser is using an encrypted connection. It does not, by itself, prove who runs the site.\n- **app** is the subdomain. It marks the web app, separate from the information pages.\n- **jumpa.chat** is the domain. The ending is **.chat**, not .com and not a file name.\n\nThe full web app address is therefore app.jumpa.chat. A page can use the word Jumpa in its title, its logo, or its text, and still be on a different domain. The domain is the part to compare.\n\nOn a computer, you can hover over a link and read the destination before you click. On a phone, press and hold a link to preview it. If the preview does not show jumpa.chat or app.jumpa.chat, do not sign in there.",
+      "rawMarkdown": "Read the address in parts.\n\n- **https** means the browser is using an encrypted connection. It does not, by itself, prove who runs the site.\n- **app** is the subdomain. It marks the web app, separate from the information pages.\n- **jumpa.chat** is the domain. The ending is **.chat**, not .com and not a file name.\n\nThe full web app address is therefore app.jumpa.chat. A page can use the word Jumpa in its title, its logo, or its text, and still be on a different domain. The domain is the part to compare.\n\nOn a computer, you can hover over a link and read the destination before you click. On a phone, press and hold a link to preview it. If the preview does not show jumpa.chat or app.jumpa.chat, do not sign in there."
+    },
+    {
+      "id": "similar-looking-addresses",
+      "title": "Similar-looking addresses",
+      "body": "A similar address is not the same address. Watch for:\n\n- A different ending, such as a domain that is not jumpa.chat.\n- Extra words joined to the name, or the words in a different order.\n- A missing dot, so that \"app\" and \"jumpa\" are glued together.\n- A spelling that is close but not exact.\n\nThis guide's own domain, appjumpachat.com, is also not Jumpa. It is an independent guide. Use it to read directions, then open Jumpa's address yourself.\n\nOne search result is worth knowing about, without treating it as proof of anything more. A Google result for \"jumpa chat login\" showed a privacy page on **appjumpa.chat**, titled as a Jumpa privacy page. That domain is not the address Jumpa publishes. When this guide tried to open appjumpa.chat later, the page returned \"not found.\" A missing page today does not tell you what it showed before. The useful habit is the same either way: compare the domain with app.jumpa.chat before you sign in.\n\nDo not enter a Google password on a domain you have not checked.",
+      "rawMarkdown": "A similar address is not the same address. Watch for:\n\n- A different ending, such as a domain that is not jumpa.chat.\n- Extra words joined to the name, or the words in a different order.\n- A missing dot, so that \"app\" and \"jumpa\" are glued together.\n- A spelling that is close but not exact.\n\nThis guide's own domain, appjumpachat.com, is also not Jumpa. It is an independent guide. Use it to read directions, then open Jumpa's address yourself.\n\nOne search result is worth knowing about, without treating it as proof of anything more. A Google result for \"jumpa chat login\" showed a privacy page on **appjumpa.chat**, titled as a Jumpa privacy page. That domain is not the address Jumpa publishes. When this guide tried to open appjumpa.chat later, the page returned \"not found.\" A missing page today does not tell you what it showed before. The useful habit is the same either way: compare the domain with app.jumpa.chat before you sign in.\n\nDo not enter a Google password on a domain you have not checked."
+    },
+    {
+      "id": "there-is-no-official-store-app-right-now",
+      "title": "There is no official store app right now",
+      "body": "Jumpa's browser guide says Jumpa is not currently on the Play Store or the App Store. It says the web version is the official one, and it says to beware of copycat apps that claim to be Jumpa.\n\nSo a store listing that uses the name Jumpa is not, by that name alone, the service at app.jumpa.chat. Other products also use the word Jumpa. They are not this chat service.\n\nDo not install an app file from a message, a forum, or a download page in order to use Jumpa. Jumpa says there is nothing to download. Open the web address in a browser.\n\nThis guide does not recommend any third-party app, modified version, or unofficial download.",
+      "rawMarkdown": "Jumpa's browser guide says Jumpa is not currently on the Play Store or the App Store. It says the web version is the official one, and it says to beware of copycat apps that claim to be Jumpa.\n\nSo a store listing that uses the name Jumpa is not, by that name alone, the service at app.jumpa.chat. Other products also use the word Jumpa. They are not this chat service.\n\nDo not install an app file from a message, a forum, or a download page in order to use Jumpa. Jumpa says there is nothing to download. Open the web address in a browser.\n\nThis guide does not recommend any third-party app, modified version, or unofficial download."
+    },
+    {
+      "id": "what-the-official-pages-look-like-in-practice",
+      "title": "What the official pages look like in practice",
+      "body": "You do not need a special badge. You need the published address and Jumpa's own description.\n\nOn its English homepage, Jumpa says:\n\n- It is a web app for meeting and chatting with new people.\n- You are paired at random, the first conversation is text, and you can add the other person as a friend if you both agree.\n- It is free to use for finding someone and chatting, with an optional VIP subscription for extra features.\n- Sign-in uses Google.\n- It is for adults 18 and over only.\n- The app is currently in Indonesian, and most people you meet speak Indonesian.\n\nIf a page asks you to pay before you can open the basic chat, or asks you to install a file before you can sign in, that does not match this description. Leave and open app.jumpa.chat directly.",
+      "rawMarkdown": "You do not need a special badge. You need the published address and Jumpa's own description.\n\nOn its English homepage, Jumpa says:\n\n- It is a web app for meeting and chatting with new people.\n- You are paired at random, the first conversation is text, and you can add the other person as a friend if you both agree.\n- It is free to use for finding someone and chatting, with an optional VIP subscription for extra features.\n- Sign-in uses Google.\n- It is for adults 18 and over only.\n- The app is currently in Indonesian, and most people you meet speak Indonesian.\n\nIf a page asks you to pay before you can open the basic chat, or asks you to install a file before you can sign in, that does not match this description. Leave and open app.jumpa.chat directly."
+    },
+    {
+      "id": "a-safe-way-to-open-jumpa",
+      "title": "A safe way to open Jumpa",
+      "body": "1. Open your browser.\n2. Type app.jumpa.chat yourself, or use the link on this page labeled \"Go to the official Jumpa site.\"\n3. Look at the address bar. It should show app.jumpa.chat.\n4. Sign in with Google only on that page.\n5. If the address is different, close the page.\n\nYou can also start from https://jumpa.chat/ and follow the link Jumpa places there to its web app. Check the address again after the link opens.\n\nFor the sign-in steps, see [how to sign in to Jumpa Chat with Google](/jumpa-chat-login/). If the correct address opens but does not work, see [Jumpa Chat not working](/jumpa-chat-not-working/).",
+      "rawMarkdown": "1. Open your browser.\n2. Type app.jumpa.chat yourself, or use the link on this page labeled \"Go to the official Jumpa site.\"\n3. Look at the address bar. It should show app.jumpa.chat.\n4. Sign in with Google only on that page.\n5. If the address is different, close the page.\n\nYou can also start from https://jumpa.chat/ and follow the link Jumpa places there to its web app. Check the address again after the link opens.\n\nFor the sign-in steps, see [how to sign in to Jumpa Chat with Google](/jumpa-chat-login/). If the correct address opens but does not work, see [Jumpa Chat not working](/jumpa-chat-not-working/)."
+    },
+    {
+      "id": "home-screen-shortcuts",
+      "title": "Home-screen shortcuts",
+      "body": "Jumpa says you can add the web app to your home screen. That shortcut is optional.\n\n- Android, Chrome: open the three-dot menu and choose Add to Home screen or Install app.\n- iPhone, Safari: tap Share, then choose Add to Home Screen.\n- Computer, Chrome or Edge: click the install icon in the address bar when it appears.\n\nAdd the shortcut only after you have opened the real address. A shortcut keeps the address you saved. If you saved the wrong site, the icon will open the wrong site again.",
+      "rawMarkdown": "Jumpa says you can add the web app to your home screen. That shortcut is optional.\n\n- Android, Chrome: open the three-dot menu and choose Add to Home screen or Install app.\n- iPhone, Safari: tap Share, then choose Add to Home Screen.\n- Computer, Chrome or Edge: click the install icon in the address bar when it appears.\n\nAdd the shortcut only after you have opened the real address. A shortcut keeps the address you saved. If you saved the wrong site, the icon will open the wrong site again."
+    },
+    {
+      "id": "what-this-guide-is",
+      "title": "What this guide is",
+      "body": "The homepage of this site, [App Jumpa Chat](/), is an independent guide to the published address. It is not Jumpa. It does not host sign-in. It does not ask for a password.\n\nRead [About](/about/) for who runs this guide and what it cannot do.",
+      "rawMarkdown": "The homepage of this site, [App Jumpa Chat](/), is an independent guide to the published address. It is not Jumpa. It does not host sign-in. It does not ask for a password.\n\nRead [About](/about/) for who runs this guide and what it cannot do."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the official Jumpa website?",
+      "answer": "The official information site is https://jumpa.chat/. The official web app, where you sign in, is https://app.jumpa.chat/."
+    },
+    {
+      "question": "Is appjumpachat.com the official Jumpa site?",
+      "answer": "No. appjumpachat.com is an independent guide. It is not affiliated with, sponsored, or endorsed by Jumpa."
+    },
+    {
+      "question": "Is there an official Jumpa app in the Play Store or App Store?",
+      "answer": "Jumpa says it is not currently on the Play Store or the App Store, and that the web version is the official one. It says to beware of copycat apps that claim to be Jumpa."
+    },
+    {
+      "question": "How can I check a link before I open it?",
+      "answer": "Look at the domain. On a computer, hover over the link. On a phone, press and hold it to preview the address. Compare it with app.jumpa.chat or jumpa.chat."
+    },
+    {
+      "question": "Does https mean the site is official?",
+      "answer": "No. https means the connection is encrypted. It does not prove that the domain is Jumpa's. Check the domain name as well."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Check the Official Jumpa Website",
+    "url": "https://site.example/jumpa-official-website/",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31"
+  }
+}
