@@ -122,11 +122,6 @@ form[data-shipsite-contact] button:focus-visible{outline:3px solid #006D75;outli
 .adsterra-space{display:flex;justify-content:center;align-items:flex-start;width:100%;margin:0 auto;overflow:hidden}
 .adsterra-responsive .adsterra-space{height:90px}
 .adsterra-middle .adsterra-space{height:250px}
-.adsterra-native .adsterra-native-space{display:block;min-height:270px;width:min(100% - 32px,960px)}
-@media(min-width:768px) and (max-width:1199px){
- .adsterra-native .adsterra-native-space{min-height:640px}
-}
 @media(max-width:767px){
  .adsterra-responsive .adsterra-space{height:50px}
- .adsterra-native .adsterra-native-space{min-height:1280px}
 }

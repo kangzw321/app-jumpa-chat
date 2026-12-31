@@ -1,10 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 // Adsterra snippets supplied by the owner. Keep them verbatim.
 const CODES = {
-  "A": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/a2ec7f53f3e2374bc8ae46e34b6df283\"></script>\n<div id=\"container-a2ec7f53f3e2374bc8ae46e34b6df283\"></div>",
   "B": "<script>\n  atOptions = {\n    'key' : 'e699e3b702f16ecaae3f1fc915fc3842',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/e699e3b702f16ecaae3f1fc915fc3842\"></script>",
   "C": "<script>\n  atOptions = {\n    'key' : '99a61738545d022294b36b926207d99e',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/99a61738545d022294b36b926207d99e\"></script>",
   "D": "<script>\n  atOptions = {\n    'key' : '8c492ed776c78467de59479311ce1ec7',\n    'format' : 'iframe',\n    'height' : 50,\n    'width' : 320,\n    'params' : {}\n  };\n</script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/8c492ed776c78467de59479311ce1ec7\"></script>"
@@ -63,36 +62,6 @@ export function MiddleAd() {
     <aside className="adsterra-slot adsterra-middle" aria-label="Advertisement" data-adsterra-slot="middle">
       <span className="adsterra-label">Advertisement</span>
       <div className="adsterra-space">{mounted ? <Banner unit="C" /> : null}</div>
-    </aside>
-  );
-}
-
-export function NativeAd() {
-  const holder = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const node = holder.current;
-    if (!node) return;
-    // Recreate the supplied elements so the script runs after hydration and
-    // after client-side navigation. The container is in place before loading.
-    const template = document.createElement("template");
-    template.innerHTML = CODES.A;
-    for (const original of Array.from(template.content.children)) {
-      if (original.tagName === "SCRIPT") {
-        const script = document.createElement("script");
-        for (const attr of Array.from(original.attributes)) script.setAttribute(attr.name, attr.value);
-        node.appendChild(script);
-      } else {
-        node.appendChild(document.importNode(original, true));
-      }
-    }
-    return () => {
-      node.replaceChildren();
-    };
-  }, []);
-  return (
-    <aside className="adsterra-slot adsterra-native" aria-label="Advertisement" data-adsterra-slot="native">
-      <span className="adsterra-label">Advertisement</span>
-      <div className="adsterra-space adsterra-native-space" ref={holder} />
     </aside>
   );
 }
