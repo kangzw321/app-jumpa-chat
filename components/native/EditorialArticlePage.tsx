@@ -4,6 +4,7 @@ import type { PageSection } from "@/lib/content";
 import { Faq, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { MiddleAd, NativeAd, ResponsiveAd } from "@/components/Adsterra";
 
 const DISCLOSURE = "Independent guide. Not affiliated with, sponsored, or endorsed by Jumpa.";
 
@@ -172,12 +173,17 @@ export default function EditorialArticlePage({ config, content }: NativeRoutePro
           ) : null}
         </header>
 
-        {content.sections.map((section) => {
+        <ResponsiveAd />
+
+        {content.sections.map((section, index) => {
           const md = (section as PageSection & { rawMarkdown?: string }).rawMarkdown ?? section.body;
           return (
-            <Section key={section.id} id={section.id} title={section.title}>
-              {renderMarkdownBlocks(md)}
-            </Section>
+            <Fragment key={section.id}>
+              <Section id={section.id} title={section.title}>
+                {renderMarkdownBlocks(md)}
+              </Section>
+              {index === Math.floor(content.sections.length / 2) - 1 ? <MiddleAd /> : null}
+            </Fragment>
           );
         })}
 
@@ -195,6 +201,7 @@ export default function EditorialArticlePage({ config, content }: NativeRoutePro
         <div className="ss-container" style={{ paddingBottom: "48px" }}>
           <a className="text-link legal-return" href="/">{strings.backToGuide}</a>
         </div>
+        <NativeAd />
       </main>
       <SiteFooter config={config} />
     </>
