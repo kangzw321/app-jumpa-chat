@@ -115,3 +115,18 @@ form[data-shipsite-contact] button:focus-visible{outline:3px solid #006D75;outli
 @media(max-width:600px){.condition-list li{padding:8px 12px}.condition-detail,.independent-note{font-size:15px}.ss-hero .ss-tool-part{gap:12px}.address-line{font-size:clamp(14px,4.5vw,21px)}.address-table{min-width:540px;table-layout:auto}.address-table :is(th,td){overflow-wrap:normal;word-break:normal;white-space:normal}.address-table th{font-size:16px}}
 
 .ss-footer-small{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+
+/* Adsterra slots: normal document flow, with space reserved before ads load. */
+.adsterra-slot{grid-column:full;position:relative;box-sizing:border-box;width:100%;margin:0 auto;padding:32px 0 32px;background:#EAF4F1;color:#365A60;text-align:center;isolation:isolate}
+.adsterra-label{display:block;height:16px;margin:0 0 8px;font-size:12px;line-height:16px;font-weight:400}
+.adsterra-space{display:flex;justify-content:center;align-items:flex-start;width:100%;margin:0 auto;overflow:hidden}
+.adsterra-responsive .adsterra-space{height:90px}
+.adsterra-middle .adsterra-space{height:250px}
+.adsterra-native .adsterra-native-space{display:block;min-height:270px;width:min(100% - 32px,960px)}
+@media(min-width:768px) and (max-width:1199px){
+ .adsterra-native .adsterra-native-space{min-height:640px}
+}
+@media(max-width:767px){
+ .adsterra-responsive .adsterra-space{height:50px}
+ .adsterra-native .adsterra-native-space{min-height:1180px}
+}

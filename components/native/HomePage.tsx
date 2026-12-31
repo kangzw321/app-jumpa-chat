@@ -4,6 +4,8 @@ import { Section, Faq } from '@/components/Layout';
 import { SiteHeader, SiteFooter } from '@/components/site/SiteChrome';
 import { uiStringsFor } from '@/lib/ui-strings';
 import { CopyLines, SectionCopy } from './Copy';
+import { MiddleAd, NativeAd, ResponsiveAd } from '@/components/Adsterra';
+import { Fragment } from 'react';
 
 export default function HomePage({config,content}:NativeRouteProps) {
   const ui=uiStringsFor(config.language);
@@ -22,7 +24,8 @@ export default function HomePage({config,content}:NativeRouteProps) {
       </section></div>
       <div className="ss-hero-intro"><CopyLines text={content.heroText}/></div>
     </section>
-    <div className="guide-body">{content.sections.map((s,i)=>{
+    <ResponsiveAd/><div className="guide-body">{content.sections.map((s,i)=>{
+      const part=(()=>{
       const last=i===content.sections.length-1;
       if (['sign-in', 'browser-access', 'checking', 'sources'].includes(s.id)) {
         return <div key={s.id} id={s.id} className="guide-part ss-container">
@@ -36,6 +39,9 @@ export default function HomePage({config,content}:NativeRouteProps) {
           {last && <a className="ss-primary" href="#official-access">{ui.openJumpa}</a>}
         </Section>
       </div>;
+    })();
+      return <Fragment key={s.id}>{part}{i===3?<MiddleAd/>:null}</Fragment>;
     })}</div>
+    <NativeAd/>
   </main><SiteFooter config={config}/></>;
 }
