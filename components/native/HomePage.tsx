@@ -4,7 +4,7 @@ import { Section, Faq } from '@/components/Layout';
 import { SiteHeader, SiteFooter } from '@/components/site/SiteChrome';
 import { uiStringsFor } from '@/lib/ui-strings';
 import { CopyLines, SectionCopy } from './Copy';
-import { MiddleAd, ResponsiveAd } from '@/components/Adsterra';
+import { MiddleAd, NativeAd, ResponsiveAd } from '@/components/Adsterra';
 import { Fragment } from 'react';
 
 export default function HomePage({config,content}:NativeRouteProps) {
@@ -42,5 +42,6 @@ export default function HomePage({config,content}:NativeRouteProps) {
     })();
       return <Fragment key={s.id}>{part}{i===3?<MiddleAd/>:null}</Fragment>;
     })}</div>
+    <NativeAd/>
   </main><SiteFooter config={config}/></>;
 }

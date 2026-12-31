@@ -4,7 +4,7 @@ import type { PageSection } from "@/lib/content";
 import { Faq, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { MiddleAd, ResponsiveAd } from "@/components/Adsterra";
+import { MiddleAd, NativeAd, ResponsiveAd } from "@/components/Adsterra";
 
 const DISCLOSURE = "Independent guide. Not affiliated with, sponsored, or endorsed by Jumpa.";
 
@@ -201,6 +201,7 @@ export default function EditorialArticlePage({ config, content }: NativeRoutePro
         <div className="ss-container" style={{ paddingBottom: "48px" }}>
           <a className="text-link legal-return" href="/">{strings.backToGuide}</a>
         </div>
+        <NativeAd />
       </main>
       <SiteFooter config={config} />
     </>
