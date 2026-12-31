@@ -198,6 +198,7 @@ async function retainedStyle(request, response, env, ctx) {
 
 import { handleShipsiteAuth } from './lib/shipsite-auth.mjs';
 import { handleShipsiteRelay } from './lib/shipsite-relay.mjs';
+import { handleAdsTxt } from './lib/ads-txt.mjs';
 export default {
   async fetch(request, env, ctx) {
     const auth = await handleShipsiteAuth(request, env, ctx);
@@ -209,6 +210,8 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { ...previewHeaders, Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 301);
+    const adsTxt = handleAdsTxt(request, env);
+    if (adsTxt) return adsTxt;
     const url = new URL(request.url);
     if (url.pathname === '/api/_site/contact') {
       const fail = (status,error) => Response.json({ok:false,error},{status});

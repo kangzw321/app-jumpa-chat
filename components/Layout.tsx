@@ -463,7 +463,7 @@ export function Brand({ name, logo, href = "/", className }: { name: ReactNode; 
 export type HeaderGroup = { label: ReactNode; links: ReactNode };
 
 /** Links the header row shows; the rest go into its one second-level menu, and every page is in the footer. */
-export const HEADER_LINKS_MAX = 4;
+export const HEADER_LINKS_MAX = 5;
 
 /** The plain text of a node, to compare a link's words with the brand's. */
 function textOf(node: ReactNode): string {

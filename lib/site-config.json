@@ -35,16 +35,151 @@
       "lastModified": "2026-12-28"
     },
     {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About App Jumpa Chat: An Independent Jumpa Guide",
+      "description": "About App Jumpa Chat, an independent English guide to Jumpa's web address and Google sign-in. Not affiliated with Jumpa. No passwords collected.",
+      "index": true,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "return_to_product"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/jumpa-chat-login/",
+      "contentKey": "jumpa-chat-login",
+      "title": "How to Sign In to Jumpa Chat with Google",
+      "description": "How to sign in to Jumpa Chat with Google at app.jumpa.chat: setup details, what others see, and what to check first. Independent guide.",
+      "index": true,
+      "canonical": "/jumpa-chat-login/",
+      "navLabel": "Google sign-in",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/jumpa-chat-login/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "return_to_product"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/jumpa-chat-not-working/",
+      "contentKey": "jumpa-chat-not-working",
+      "title": "Jumpa Chat Not Working? Checks for Opening and Sign-In",
+      "description": "Jumpa Chat not opening or Google sign-in not finishing? Check the address, browser, age step, queue, and notifications. Independent guide.",
+      "index": true,
+      "canonical": "/jumpa-chat-not-working/",
+      "navLabel": "Not working",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/jumpa-chat-not-working/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "return_to_product"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/jumpa-official-website/",
+      "contentKey": "jumpa-official-website",
+      "title": "How to Check the Official Jumpa Website",
+      "description": "How to check the official Jumpa website: compare jumpa.chat and app.jumpa.chat, spot look-alike addresses, and avoid copycat apps.",
+      "index": true,
+      "canonical": "/jumpa-official-website/",
+      "navLabel": "Check the official website",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/jumpa-official-website/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "return_to_product"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/jumpa-safety-and-privacy/",
+      "contentKey": "jumpa-safety-and-privacy",
+      "title": "Jumpa Chat Safety and Privacy: Reports, Blocks, Data",
+      "description": "What others see in a Jumpa random chat, how report and block work, what Jumpa stores, and how to delete an account. Independent guide.",
+      "index": true,
+      "canonical": "/jumpa-safety-and-privacy/",
+      "navLabel": "Safety and privacy",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/jumpa-safety-and-privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "return_to_product"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
       "path": "/privacy/",
       "contentKey": "privacy",
       "title": "Site Privacy Notice | App Jumpa Chat",
       "description": "Site privacy explained: what App Jumpa Chat collects, how messages and visit statistics are used, browser storage, external services, and deletion choices.",
-      "index": false,
+      "index": true,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
       "role": "legal",
       "routeArchetype": "legal",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/privacy/",
@@ -67,11 +202,11 @@
       "contentKey": "contact",
       "title": "App Jumpa Chat Contact",
       "description": "Contact App Jumpa Chat through the message form to report a guide error, ask a privacy question or flag a site problem. See what details help us act.",
-      "index": false,
+      "index": true,
       "canonical": "/contact/",
       "navLabel": "App Jumpa Chat Contact",
       "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/contact/",
@@ -94,11 +229,11 @@
       "contentKey": "terms",
       "title": "App Jumpa Chat Terms of Use",
       "description": "Terms for using App Jumpa Chat, an independent guide to Jumpa’s official link and sign-in, covering external sites, acceptable use and liability limits.",
-      "index": false,
+      "index": true,
       "canonical": "/terms/",
       "navLabel": "App Jumpa Chat Terms of Use",
       "routeArchetype": "legal",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/terms/",
@@ -121,11 +256,11 @@
       "contentKey": "cookies",
       "title": "App Jumpa Chat Cookie Notice",
       "description": "How App Jumpa Chat uses cookies and browser storage for site operation and visit statistics, plus steps to clear or block them in your browser.",
-      "index": false,
+      "index": true,
       "canonical": "/cookies/",
       "navLabel": "App Jumpa Chat Cookie Notice",
       "routeArchetype": "legal",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/cookies/",
@@ -148,6 +283,26 @@
     {
       "label": "Guide",
       "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Sign-In",
+      "href": "/jumpa-chat-login/"
+    },
+    {
+      "label": "Not Working",
+      "href": "/jumpa-chat-not-working/"
+    },
+    {
+      "label": "Official Site",
+      "href": "/jumpa-official-website/"
+    },
+    {
+      "label": "Safety",
+      "href": "/jumpa-safety-and-privacy/"
     }
   ],
   "navGroups": [],
@@ -556,6 +711,26 @@
         {
           "label": "Official link guide",
           "href": "/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Google sign-in",
+          "href": "/jumpa-chat-login/"
+        },
+        {
+          "label": "Not working",
+          "href": "/jumpa-chat-not-working/"
+        },
+        {
+          "label": "Check the official website",
+          "href": "/jumpa-official-website/"
+        },
+        {
+          "label": "Safety and privacy",
+          "href": "/jumpa-safety-and-privacy/"
         },
         {
           "label": "Contact",

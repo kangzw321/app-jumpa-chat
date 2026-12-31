@@ -1,0 +1,105 @@
+{
+  "title": "About App Jumpa Chat: An Independent Jumpa Guide",
+  "description": "About App Jumpa Chat, an independent English guide to Jumpa's web address and Google sign-in. Not affiliated with Jumpa. No passwords collected.",
+  "h1": "About App Jumpa Chat",
+  "heroText": "App Jumpa Chat is an independent English guide to Jumpa, a browser-based chat service. This site helps people find the correct Jumpa web address, understand how Google sign-in works, and learn the basic rules before they open the service. It is run independently. It is not Jumpa, it is not operated by Jumpa, and it is not endorsed by Jumpa.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-this-site-does",
+      "title": "What this site does",
+      "body": "People often search for a Jumpa address and land on a page that looks similar but is not the service they meant to open. This guide exists to make that first step clearer.\n\nOn this site you can:\n\n- See the web address that Jumpa publishes for its own service: [https://app.jumpa.chat/](https://app.jumpa.chat/).\n- Read, in plain English, how Jumpa says sign-in works.\n- Learn which details Jumpa says other people can see, and which safety tools Jumpa says are inside a chat.\n- Check a short list of steps if the page does not open or sign-in does not finish.\n- Find links to Jumpa's own pages, so you can read the original wording yourself.\n\nThis site explains. It does not run chats, match people, or store Jumpa accounts.",
+      "rawMarkdown": "People often search for a Jumpa address and land on a page that looks similar but is not the service they meant to open. This guide exists to make that first step clearer.\n\nOn this site you can:\n\n- See the web address that Jumpa publishes for its own service: [https://app.jumpa.chat/](https://app.jumpa.chat/).\n- Read, in plain English, how Jumpa says sign-in works.\n- Learn which details Jumpa says other people can see, and which safety tools Jumpa says are inside a chat.\n- Check a short list of steps if the page does not open or sign-in does not finish.\n- Find links to Jumpa's own pages, so you can read the original wording yourself.\n\nThis site explains. It does not run chats, match people, or store Jumpa accounts."
+    },
+    {
+      "id": "what-this-site-is-not",
+      "title": "What this site is not",
+      "body": "This site is not the official Jumpa website. The official information site is [https://jumpa.chat/](https://jumpa.chat/). The official web app is [https://app.jumpa.chat/](https://app.jumpa.chat/).\n\nThis site does not:\n\n- Sign you in to Jumpa or to Google.\n- Ask for a Google password, a Google code, or a payment card.\n- Create, change, recover, or delete a Jumpa account.\n- Read your Jumpa messages or act on a report.\n- Sell VIP, Gems, or any other Jumpa item.\n- Speak for Jumpa about its rules, prices, or account decisions.\n\nIf a page, message, or download claims that this guide is Jumpa, that claim is wrong.",
+      "rawMarkdown": "This site is not the official Jumpa website. The official information site is [https://jumpa.chat/](https://jumpa.chat/). The official web app is [https://app.jumpa.chat/](https://app.jumpa.chat/).\n\nThis site does not:\n\n- Sign you in to Jumpa or to Google.\n- Ask for a Google password, a Google code, or a payment card.\n- Create, change, recover, or delete a Jumpa account.\n- Read your Jumpa messages or act on a report.\n- Sell VIP, Gems, or any other Jumpa item.\n- Speak for Jumpa about its rules, prices, or account decisions.\n\nIf a page, message, or download claims that this guide is Jumpa, that claim is wrong."
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "This site is run independently. We do not publish a personal name, a company name, or a team size, because none of those details are needed to use the guide. What matters is the boundary: the people who maintain these pages are not Jumpa's team, and they cannot see Jumpa accounts.\n\nThe site is written in English. Many people who look for Jumpa are in Indonesia, and Jumpa says its app is currently in Indonesian. The English pages here are a reading aid. They do not replace Jumpa's own pages.",
+      "rawMarkdown": "This site is run independently. We do not publish a personal name, a company name, or a team size, because none of those details are needed to use the guide. What matters is the boundary: the people who maintain these pages are not Jumpa's team, and they cannot see Jumpa accounts.\n\nThe site is written in English. Many people who look for Jumpa are in Indonesia, and Jumpa says its app is currently in Indonesian. The English pages here are a reading aid. They do not replace Jumpa's own pages."
+    },
+    {
+      "id": "how-we-check-facts-about-jumpa",
+      "title": "How we check facts about Jumpa",
+      "body": "Statements about Jumpa on this site come from Jumpa's own public pages. The main sources are:\n\n- The official homepage, [https://jumpa.chat/en/](https://jumpa.chat/en/).\n- The official browser guide, [https://jumpa.chat/en/chat-without-app/](https://jumpa.chat/en/chat-without-app/).\n- The official pages about anonymous chat and talking to new people, [https://jumpa.chat/en/anonymous-chat/](https://jumpa.chat/en/anonymous-chat/) and [https://jumpa.chat/en/talk-to-strangers/](https://jumpa.chat/en/talk-to-strangers/).\n- Jumpa's privacy policy and terms, linked from the official site at [https://app.jumpa.chat/legal/privacy](https://app.jumpa.chat/legal/privacy) and [https://app.jumpa.chat/legal/tos](https://app.jumpa.chat/legal/tos).\n\nWhen a detail is not written on those pages, we do not present it as a Jumpa rule. General browser advice, when we give it, is labeled as general advice.\n\nJumpa can change its pages. A guide can fall behind. If a step here does not match what you see on Jumpa, trust the page on Jumpa's own domain and tell us through the contact page.",
+      "rawMarkdown": "Statements about Jumpa on this site come from Jumpa's own public pages. The main sources are:\n\n- The official homepage, [https://jumpa.chat/en/](https://jumpa.chat/en/).\n- The official browser guide, [https://jumpa.chat/en/chat-without-app/](https://jumpa.chat/en/chat-without-app/).\n- The official pages about anonymous chat and talking to new people, [https://jumpa.chat/en/anonymous-chat/](https://jumpa.chat/en/anonymous-chat/) and [https://jumpa.chat/en/talk-to-strangers/](https://jumpa.chat/en/talk-to-strangers/).\n- Jumpa's privacy policy and terms, linked from the official site at [https://app.jumpa.chat/legal/privacy](https://app.jumpa.chat/legal/privacy) and [https://app.jumpa.chat/legal/tos](https://app.jumpa.chat/legal/tos).\n\nWhen a detail is not written on those pages, we do not present it as a Jumpa rule. General browser advice, when we give it, is labeled as general advice.\n\nJumpa can change its pages. A guide can fall behind. If a step here does not match what you see on Jumpa, trust the page on Jumpa's own domain and tell us through the contact page."
+    },
+    {
+      "id": "what-jumpa-says-about-itself-in-short",
+      "title": "What Jumpa says about itself, in short",
+      "body": "Jumpa describes itself as a web app for meeting and chatting with new people. It says you are paired at random with another user, the first conversation is text, and you can add that person as a friend if you both agree. It says the service runs in a browser, sign-in uses a Google account, and it is only for people aged 18 or over.\n\nThose points are Jumpa's description, summarized here. The pages on this site go into one topic at a time, so this About page does not repeat every step.",
+      "rawMarkdown": "Jumpa describes itself as a web app for meeting and chatting with new people. It says you are paired at random with another user, the first conversation is text, and you can add that person as a friend if you both agree. It says the service runs in a browser, sign-in uses a Google account, and it is only for people aged 18 or over.\n\nThose points are Jumpa's description, summarized here. The pages on this site go into one topic at a time, so this About page does not repeat every step."
+    },
+    {
+      "id": "pages-on-this-site",
+      "title": "Pages on this site",
+      "body": "- [Official link and sign-in guide](/) is the homepage. It shows the published web address and a short overview.\n- [How to sign in to Jumpa Chat with Google](/jumpa-chat-login/) explains the sign-in steps and what Google sign-in does and does not share.\n- [Jumpa Chat not working](/jumpa-chat-not-working/) lists checks for a page that will not open or a sign-in that does not finish.\n- [How to check the official Jumpa website](/jumpa-official-website/) explains how to tell Jumpa's published address from a similar-looking address or an unofficial download.\n- [Jumpa safety and privacy](/jumpa-safety-and-privacy/) explains what Jumpa says other people can see, and how report, block, and account deletion are described.\n- [Contact](/contact/) is the form for this guide.\n- [Privacy Notice](/privacy/), [Terms of Use](/terms/), and [Cookie Notice](/cookies/) explain how this guide site itself handles information.",
+      "rawMarkdown": "- [Official link and sign-in guide](/) is the homepage. It shows the published web address and a short overview.\n- [How to sign in to Jumpa Chat with Google](/jumpa-chat-login/) explains the sign-in steps and what Google sign-in does and does not share.\n- [Jumpa Chat not working](/jumpa-chat-not-working/) lists checks for a page that will not open or a sign-in that does not finish.\n- [How to check the official Jumpa website](/jumpa-official-website/) explains how to tell Jumpa's published address from a similar-looking address or an unofficial download.\n- [Jumpa safety and privacy](/jumpa-safety-and-privacy/) explains what Jumpa says other people can see, and how report, block, and account deletion are described.\n- [Contact](/contact/) is the form for this guide.\n- [Privacy Notice](/privacy/), [Terms of Use](/terms/), and [Cookie Notice](/cookies/) explain how this guide site itself handles information."
+    },
+    {
+      "id": "age",
+      "title": "Age",
+      "body": "Jumpa states that its service is only for people aged 18 or over, and that it asks for a date of birth at sign-up. This guide is general information. It does not change that rule, and it does not help anyone get around it.",
+      "rawMarkdown": "Jumpa states that its service is only for people aged 18 or over, and that it asks for a date of birth at sign-up. This guide is general information. It does not change that rule, and it does not help anyone get around it."
+    },
+    {
+      "id": "privacy-on-this-guide",
+      "title": "Privacy on this guide",
+      "body": "You can read these pages without creating an account here. This site does not ask for a Jumpa password or a Google password. If you use the contact form, the message you type is sent to the owner of this guide, not to Jumpa.\n\nAnything you type after you open Jumpa is handled by Jumpa, under Jumpa's own privacy policy. Questions about a Jumpa account, a Jumpa message, or a Jumpa purchase belong to Jumpa.",
+      "rawMarkdown": "You can read these pages without creating an account here. This site does not ask for a Jumpa password or a Google password. If you use the contact form, the message you type is sent to the owner of this guide, not to Jumpa.\n\nAnything you type after you open Jumpa is handled by Jumpa, under Jumpa's own privacy policy. Questions about a Jumpa account, a Jumpa message, or a Jumpa purchase belong to Jumpa."
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "Because this site has no access to Jumpa, we cannot:\n\n- Reset or recover a Google account.\n- Approve a sign-in that Jumpa has blocked.\n- Change a display name, username, or date of birth on Jumpa.\n- Remove a block, restore a friend, or decide a moderation case.\n- Confirm why Jumpa's own page is down at a given moment.\n\nFor those issues, use Jumpa's own support. Jumpa's contact page says that after you sign in you can open Jumpa Support, and that if you cannot sign in you can email Jumpa at support [at] jumpa.chat. Jumpa says it replies within 2 working days.",
+      "rawMarkdown": "Because this site has no access to Jumpa, we cannot:\n\n- Reset or recover a Google account.\n- Approve a sign-in that Jumpa has blocked.\n- Change a display name, username, or date of birth on Jumpa.\n- Remove a block, restore a friend, or decide a moderation case.\n- Confirm why Jumpa's own page is down at a given moment.\n\nFor those issues, use Jumpa's own support. Jumpa's contact page says that after you sign in you can open Jumpa Support, and that if you cannot sign in you can email Jumpa at support [at] jumpa.chat. Jumpa says it replies within 2 working days."
+    },
+    {
+      "id": "contact-this-guide",
+      "title": "Contact this guide",
+      "body": "To report a wrong link, a guide step that no longer matches Jumpa, or a problem with these pages, use the [contact form](/contact/). Do not send a password, a sign-in code, or a private chat transcript.\n\nIf you want a reply, include a contact address you check. The form says replies are not immediate and that there is no guaranteed response time.",
+      "rawMarkdown": "To report a wrong link, a guide step that no longer matches Jumpa, or a problem with these pages, use the [contact form](/contact/). Do not send a password, a sign-in code, or a private chat transcript.\n\nIf you want a reply, include a contact address you check. The form says replies are not immediate and that there is no guaranteed response time."
+    },
+    {
+      "id": "independence-statement",
+      "title": "Independence statement",
+      "body": "App Jumpa Chat is an independent guide. It is not affiliated with, sponsored, or endorsed by Jumpa. Jumpa names and addresses are used only to identify the service people are looking for.",
+      "rawMarkdown": "App Jumpa Chat is an independent guide. It is not affiliated with, sponsored, or endorsed by Jumpa. Jumpa names and addresses are used only to identify the service people are looking for."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is App Jumpa Chat the official Jumpa site?",
+      "answer": "No. App Jumpa Chat is an independent guide. The official information site is https://jumpa.chat/, and the official web app is https://app.jumpa.chat/."
+    },
+    {
+      "question": "Does this site collect my Jumpa or Google password?",
+      "answer": "No. This site has no sign-in form for Jumpa or Google. Sign-in happens only on Jumpa's own page after you leave this guide."
+    },
+    {
+      "question": "Who runs this site?",
+      "answer": "This site is run independently. It is not operated by Jumpa. It does not publish a personal name or a company name."
+    },
+    {
+      "question": "Can this site fix my Jumpa account?",
+      "answer": "No. This site cannot access Jumpa accounts, messages, or moderation tools. Account help has to go through Jumpa."
+    },
+    {
+      "question": "Is Jumpa only for adults?",
+      "answer": "Yes. Jumpa states that only people aged 18 or over may use the service, and that it asks for a date of birth at sign-up."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About App Jumpa Chat",
+    "url": "https://site.example/about/",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31"
+  }
+}

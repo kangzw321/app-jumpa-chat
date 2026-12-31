@@ -1,0 +1,109 @@
+{
+  "title": "How to Sign In to Jumpa Chat with Google",
+  "description": "How to sign in to Jumpa Chat with Google at app.jumpa.chat: setup details, what others see, and what to check first. Independent guide.",
+  "h1": "How to Sign In to Jumpa Chat with Google",
+  "heroText": "Jumpa says you sign in with a Google account on its own web app, not with a separate Jumpa password. This page walks through that sign-in in plain English. It is an independent guide. Sign-in itself happens only after you leave this site and open Jumpa.",
+  "ctas": [
+    {
+      "label": "Go to the official Jumpa site",
+      "href": "https://app.jumpa.chat/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "before-you-start",
+      "title": "Before you start",
+      "body": "Check three things before you sign in.\n\n1. **The address.** Jumpa publishes its web app at app.jumpa.chat. The information pages are on jumpa.chat. If the address in the browser bar is different, stop and compare it with those two names. The [official website check](/jumpa-official-website/) explains this in more detail.\n2. **Your age.** Jumpa states that the service is only for people aged 18 or over. It asks for a date of birth during sign-up, and its terms say an account with a false age is closed.\n3. **The Google account you want to use.** Jumpa ties sign-in to a Google account. Use an account you control and can open again later.\n\nThis guide never shows a Google sign-in box. If a page on this domain asks for your Google password, it is not part of this guide.",
+      "rawMarkdown": "Check three things before you sign in.\n\n1. **The address.** Jumpa publishes its web app at app.jumpa.chat. The information pages are on jumpa.chat. If the address in the browser bar is different, stop and compare it with those two names. The [official website check](/jumpa-official-website/) explains this in more detail.\n2. **Your age.** Jumpa states that the service is only for people aged 18 or over. It asks for a date of birth during sign-up, and its terms say an account with a false age is closed.\n3. **The Google account you want to use.** Jumpa ties sign-in to a Google account. Use an account you control and can open again later.\n\nThis guide never shows a Google sign-in box. If a page on this domain asks for your Google password, it is not part of this guide."
+    },
+    {
+      "id": "where-sign-in-happens",
+      "title": "Where sign-in happens",
+      "body": "Jumpa's homepage says: open app.jumpa.chat, sign in with your Google account, then add a display name, your date of birth, and your gender. It also says there is no new password to remember.\n\nThe official browser guide says the same starting point: open a browser on Android, iPhone, or a computer, type app.jumpa.chat, sign in with your Google account, and fill in a few quick details. It says there is nothing to download.\n\nSo the sign-in page is on Jumpa's app address. It is not on this guide, and it is not a file you install.",
+      "rawMarkdown": "Jumpa's homepage says: open app.jumpa.chat, sign in with your Google account, then add a display name, your date of birth, and your gender. It also says there is no new password to remember.\n\nThe official browser guide says the same starting point: open a browser on Android, iPhone, or a computer, type app.jumpa.chat, sign in with your Google account, and fill in a few quick details. It says there is nothing to download.\n\nSo the sign-in page is on Jumpa's app address. It is not on this guide, and it is not a file you install."
+    },
+    {
+      "id": "sign-in-steps",
+      "title": "Sign-in steps",
+      "body": "These steps follow Jumpa's published description. Button labels can change, so read the screen in front of you.\n\n1. Open your browser.\n2. Type **app.jumpa.chat** in the address bar, or use this link: [Go to the official Jumpa site](https://app.jumpa.chat/).\n3. Check that the address bar shows app.jumpa.chat and that the connection uses https.\n4. Choose the Google sign-in option on Jumpa's page.\n5. Pick the Google account you want to use, on Google's own sign-in screen.\n6. Return to Jumpa and finish the short setup Jumpa asks for.\n7. Confirm that you are 18 or older and agree to Jumpa's terms and privacy policy when Jumpa asks.\n\nJumpa's sign-up screen says login uses a Google account, and that Jumpa stores the email and name only as a starting fill-in. You still choose the display name yourself.",
+      "rawMarkdown": "These steps follow Jumpa's published description. Button labels can change, so read the screen in front of you.\n\n1. Open your browser.\n2. Type **app.jumpa.chat** in the address bar, or use this link: [Go to the official Jumpa site](https://app.jumpa.chat/).\n3. Check that the address bar shows app.jumpa.chat and that the connection uses https.\n4. Choose the Google sign-in option on Jumpa's page.\n5. Pick the Google account you want to use, on Google's own sign-in screen.\n6. Return to Jumpa and finish the short setup Jumpa asks for.\n7. Confirm that you are 18 or older and agree to Jumpa's terms and privacy policy when Jumpa asks.\n\nJumpa's sign-up screen says login uses a Google account, and that Jumpa stores the email and name only as a starting fill-in. You still choose the display name yourself."
+    },
+    {
+      "id": "what-jumpa-asks-for-during-setup",
+      "title": "What Jumpa asks for during setup",
+      "body": "Jumpa's public homepage lists three details after Google sign-in: a display name, a date of birth, and a gender.\n\nThe sign-up screens in the Jumpa web app also ask you to:\n\n- Confirm that you are 18 or older.\n- Agree to the terms of service and the privacy policy.\n- Choose a username.\n\nJumpa's setup text says the display name is shown only to friends, and that other people do not see it in random chat. It says a username is your identity inside Jumpa, that people cannot find you by searching for the username, and that a username can be changed once every 30 days. A display name is 1 to 40 characters. A username is 3 to 20 characters, using lowercase letters, numbers, and underscores.\n\nEnter your real date of birth. Jumpa's terms say an account with a false age is closed.",
+      "rawMarkdown": "Jumpa's public homepage lists three details after Google sign-in: a display name, a date of birth, and a gender.\n\nThe sign-up screens in the Jumpa web app also ask you to:\n\n- Confirm that you are 18 or older.\n- Agree to the terms of service and the privacy policy.\n- Choose a username.\n\nJumpa's setup text says the display name is shown only to friends, and that other people do not see it in random chat. It says a username is your identity inside Jumpa, that people cannot find you by searching for the username, and that a username can be changed once every 30 days. A display name is 1 to 40 characters. A username is 3 to 20 characters, using lowercase letters, numbers, and underscores.\n\nEnter your real date of birth. Jumpa's terms say an account with a false age is closed."
+    },
+    {
+      "id": "why-jumpa-uses-google-sign-in",
+      "title": "Why Jumpa uses Google sign-in",
+      "body": "Jumpa's FAQ says signing in with Google makes an account more secure and cuts down on fake or repeat accounts, without asking you to create and remember a new password. The same FAQ says Jumpa does not post anything to your Google account.\n\nThat is Jumpa's explanation. It does not mean this guide can see your Google account. This guide does not receive the sign-in.",
+      "rawMarkdown": "Jumpa's FAQ says signing in with Google makes an account more secure and cuts down on fake or repeat accounts, without asking you to create and remember a new password. The same FAQ says Jumpa does not post anything to your Google account.\n\nThat is Jumpa's explanation. It does not mean this guide can see your Google account. This guide does not receive the sign-in."
+    },
+    {
+      "id": "what-the-other-person-can-see",
+      "title": "What the other person can see",
+      "body": "Google sign-in does not mean the other person sees your Google profile.\n\nJumpa's anonymous-chat page says your Google account is only used to sign in. It says your name and email are not shown to the other person in a random chat. In a random chat, the other person sees only your gender and your age. Your display name, username, and profile photo are not shown at that stage.\n\nJumpa says profile details open only if you tap Add friend and the other person accepts while the chat is still running. After both people accept, you can see each other's profiles, and the chat moves to the friends list.\n\nFor the privacy details, see [Jumpa safety and privacy](/jumpa-safety-and-privacy/).",
+      "rawMarkdown": "Google sign-in does not mean the other person sees your Google profile.\n\nJumpa's anonymous-chat page says your Google account is only used to sign in. It says your name and email are not shown to the other person in a random chat. In a random chat, the other person sees only your gender and your age. Your display name, username, and profile photo are not shown at that stage.\n\nJumpa says profile details open only if you tap Add friend and the other person accepts while the chat is still running. After both people accept, you can see each other's profiles, and the chat moves to the friends list.\n\nFor the privacy details, see [Jumpa safety and privacy](/jumpa-safety-and-privacy/)."
+    },
+    {
+      "id": "if-you-close-the-browser",
+      "title": "If you close the browser",
+      "body": "Jumpa's browser guide says closing the browser does not delete your account. The account is stored on Jumpa. To continue, open the web address again and sign in with Google. You can then continue from your friends list.\n\nUse the same Google account you used before. A different Google account is a different sign-in.",
+      "rawMarkdown": "Jumpa's browser guide says closing the browser does not delete your account. The account is stored on Jumpa. To continue, open the web address again and sign in with Google. You can then continue from your friends list.\n\nUse the same Google account you used before. A different Google account is a different sign-in."
+    },
+    {
+      "id": "no-download-is-required",
+      "title": "No download is required",
+      "body": "Jumpa says it is not currently on the Play Store or the App Store, and that the web version is the official one. You do not need an app file to sign in. If a page asks you to install something in order to \"log in to Jumpa,\" stop and compare the address with app.jumpa.chat.\n\nYou may add the web app to your home screen if you want a shortcut. Jumpa's browser guide gives these steps:\n\n- Android, Chrome: open the three-dot menu and choose Add to Home screen or Install app.\n- iPhone, Safari: tap Share, then choose Add to Home Screen.\n- Computer, Chrome or Edge: click the install icon in the address bar when it appears.\n\nA home-screen shortcut still opens the web app. It does not create a separate account.",
+      "rawMarkdown": "Jumpa says it is not currently on the Play Store or the App Store, and that the web version is the official one. You do not need an app file to sign in. If a page asks you to install something in order to \"log in to Jumpa,\" stop and compare the address with app.jumpa.chat.\n\nYou may add the web app to your home screen if you want a shortcut. Jumpa's browser guide gives these steps:\n\n- Android, Chrome: open the three-dot menu and choose Add to Home screen or Install app.\n- iPhone, Safari: tap Share, then choose Add to Home Screen.\n- Computer, Chrome or Edge: click the install icon in the address bar when it appears.\n\nA home-screen shortcut still opens the web app. It does not create a separate account."
+    },
+    {
+      "id": "if-sign-in-does-not-finish",
+      "title": "If sign-in does not finish",
+      "body": "If the page does not load, or Google sign-in does not return you to Jumpa, use the checks on [Jumpa Chat not working](/jumpa-chat-not-working/). Do not install an unofficial file to get past the problem, and do not create extra accounts to get around a restriction. Jumpa's terms say not to make a new account to avoid a block.\n\nIf you cannot sign in, Jumpa's own FAQ says to email its support address, written on Jumpa's contact page as support [at] jumpa.chat. This guide cannot approve a sign-in or recover a Google account.",
+      "rawMarkdown": "If the page does not load, or Google sign-in does not return you to Jumpa, use the checks on [Jumpa Chat not working](/jumpa-chat-not-working/). Do not install an unofficial file to get past the problem, and do not create extra accounts to get around a restriction. Jumpa's terms say not to make a new account to avoid a block.\n\nIf you cannot sign in, Jumpa's own FAQ says to email its support address, written on Jumpa's contact page as support [at] jumpa.chat. This guide cannot approve a sign-in or recover a Google account."
+    },
+    {
+      "id": "what-this-guide-does-not-do",
+      "title": "What this guide does not do",
+      "body": "- It does not sign you in.\n- It does not store your Google password.\n- It does not ask for payment.\n- It does not change Jumpa's age rule.\n\nAfter you leave, Jumpa's terms and privacy policy apply.",
+      "rawMarkdown": "- It does not sign you in.\n- It does not store your Google password.\n- It does not ask for payment.\n- It does not change Jumpa's age rule.\n\nAfter you leave, Jumpa's terms and privacy policy apply."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where do I sign in to Jumpa Chat?",
+      "answer": "On Jumpa's web app at https://app.jumpa.chat/. Jumpa says to open that address and sign in with a Google account. This guide does not host the sign-in."
+    },
+    {
+      "question": "Does Jumpa use a separate password?",
+      "answer": "Jumpa's homepage says there is no new password to remember, because sign-in uses a Google account."
+    },
+    {
+      "question": "Does Jumpa post to my Google account?",
+      "answer": "No, according to Jumpa's FAQ. It says Jumpa does not post anything to your Google account."
+    },
+    {
+      "question": "Can the other person see my Google name or email?",
+      "answer": "Jumpa says no. In a random chat, the other person sees only your gender and age. Your name and email are not shown there."
+    },
+    {
+      "question": "What details does Jumpa ask for after Google sign-in?",
+      "answer": "Jumpa's homepage lists a display name, date of birth, and gender. The sign-up screens also ask you to confirm you are 18 or older, agree to the terms and privacy policy, and choose a username."
+    },
+    {
+      "question": "Do I need to download an app to sign in?",
+      "answer": "No. Jumpa says it opens in a browser and that it is not currently on the Play Store or the App Store. The web version is the official one."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Sign In to Jumpa Chat with Google",
+    "url": "https://site.example/jumpa-chat-login/",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31"
+  }
+}
